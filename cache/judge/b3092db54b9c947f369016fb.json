@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "answer": {
+  "estimates": [
+   {
+    "id": "scikit-learn__scikit-learn-13328",
+    "minutes": 10
+   },
+   {
+    "id": "pytest-dev__pytest-5840",
+    "minutes": 45
+   },
+   {
+    "id": "sympy__sympy-13878",
+    "minutes": 240
+   },
+   {
+    "id": "matplotlib__matplotlib-20488",
+    "minutes": 40
+   },
+   {
+    "id": "sympy__sympy-17630",
+    "minutes": 50
+   }
+  ]
+ }
+}

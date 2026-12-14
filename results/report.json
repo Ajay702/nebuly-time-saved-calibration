@@ -1,0 +1,5325 @@
+{
+ "quick": false,
+ "swebench": {
+  "n_tasks": 500,
+  "judge_source": {
+   "judge": 500,
+   "fallback": 0
+  },
+  "judge_model": "Claude Sonnet (claude CLI, cached)",
+  "by_bucket": [
+   {
+    "bucket": "<15m",
+    "lo": null,
+    "hi": 15.0,
+    "n": 194,
+    "p10": 8.0,
+    "p50": 15.0,
+    "p90": 30.0
+   },
+   {
+    "bucket": "15m-1h",
+    "lo": 15.0,
+    "hi": 60.0,
+    "n": 261,
+    "p10": 15.0,
+    "p50": 25.0,
+    "p90": 60.0
+   },
+   {
+    "bucket": "1-4h",
+    "lo": 60.0,
+    "hi": 240.0,
+    "n": 42,
+    "p10": 31.500000000000007,
+    "p50": 67.5,
+    "p90": 146.99999999999994
+   },
+   {
+    "bucket": ">4h",
+    "lo": 240.0,
+    "hi": null,
+    "n": 3,
+    "p10": 144.0,
+    "p50": 240.0,
+    "p90": 240.0
+   }
+  ],
+  "compression_slope": 0.5424812503605781,
+  "slope_raw": 0.8016458285824755,
+  "slope_cal": 0.933989911880627,
+  "baselines": {
+   "flat": {
+    "bucket_acc": 0.522,
+    "bucket_acc_ci": [
+     0.478,
+     0.566
+    ],
+    "log_mae": 0.8262314392274549,
+    "log_mae_ci": [
+     0.7901877858383377,
+     0.8650476813388118
+    ]
+   },
+   "raw": {
+    "bucket_acc": 0.608,
+    "bucket_acc_ci": [
+     0.566,
+     0.65
+    ],
+    "log_mae": 0.5898205827847508,
+    "log_mae_ci": [
+     0.5542485040962829,
+     0.6256838276208424
+    ]
+   }
+  },
+  "calibrated": [
+   {
+    "n_labels": 25,
+    "bucket_acc": 0.6483333333333333,
+    "bucket_acc_ci": [
+     0.6171583333333334,
+     0.6821666666666666
+    ],
+    "log_mae": 0.5998169683615137,
+    "log_mae_ci": [
+     0.5660268439793972,
+     0.6312158404989708
+    ],
+    "cov80": {
+     "inside": 0.20283333333333334,
+     "overlap": 0.9848333333333333,
+     "expected": 0.8437803673364713,
+     "expected_ci": [
+      0.8300552018939691,
+      0.856592633498462
+     ],
+     "median_width_x": 8.816719335784157
+    },
+    "cov80m": {
+     "inside": 0.239,
+     "overlap": 0.9885,
+     "expected": 0.8677954950706396,
+     "expected_ci": [
+      0.8556384165039856,
+      0.8792309309820229
+     ],
+     "median_width_x": 9.826170173226295
+    },
+    "cov95": {
+     "inside": 0.576,
+     "overlap": 1.0,
+     "expected": 0.9967713281037024,
+     "expected_ci": [
+      0.9962426346592232,
+      0.9972536418330338
+     ],
+     "median_width_x": 104.41001872910174
+    },
+    "cov95m": {
+     "inside": 0.5573333333333333,
+     "overlap": 1.0,
+     "expected": 0.9932489002561486,
+     "expected_ci": [
+      0.9918841857154933,
+      0.9943972726047611
+     ],
+     "median_width_x": 71.72957465879867
+    }
+   },
+   {
+    "n_labels": 50,
+    "bucket_acc": 0.662,
+    "bucket_acc_ci": [
+     0.6268333333333334,
+     0.697
+    ],
+    "log_mae": 0.5741586508849464,
+    "log_mae_ci": [
+     0.5430755476998141,
+     0.6068892486433216
+    ],
+    "cov80": {
+     "inside": 0.11383333333333333,
+     "overlap": 0.9776666666666667,
+     "expected": 0.814089626019605,
+     "expected_ci": [
+      0.7978690826597282,
+      0.8287253425011228
+     ],
+     "median_width_x": 5.641952179882544
+    },
+    "cov80m": {
+     "inside": 0.15,
+     "overlap": 0.982,
+     "expected": 0.840539040052833,
+     "expected_ci": [
+      0.8259896783212898,
+      0.8542467264706284
+     ],
+     "median_width_x": 6.540780537346388
+    },
+    "cov95": {
+     "inside": 0.4316666666666667,
+     "overlap": 0.9978333333333333,
+     "expected": 0.9748474995539232,
+     "expected_ci": [
+      0.9700734493746722,
+      0.9791130118893735
+     ],
+     "median_width_x": 19.009791624182014
+    },
+    "cov95m": {
+     "inside": 0.4881666666666667,
+     "overlap": 0.9983333333333334,
+     "expected": 0.9847197110358591,
+     "expected_ci": [
+      0.9804889300120374,
+      0.9880622488904481
+     ],
+     "median_width_x": 28.51221054956855
+    }
+   },
+   {
+    "n_labels": 100,
+    "bucket_acc": 0.6691666666666666,
+    "bucket_acc_ci": [
+     0.6331625,
+     0.7065
+    ],
+    "log_mae": 0.5627960539608792,
+    "log_mae_ci": [
+     0.529575119577877,
+     0.5944920392894213
+    ],
+    "cov80": {
+     "inside": 0.07716666666666668,
+     "overlap": 0.9758333333333333,
+     "expected": 0.8095919828728847,
+     "expected_ci": [
+      0.7928371022943734,
+      0.8249056130702668
+     ],
+     "median_width_x": 5.158978641235649
+    },
+    "cov80m": {
+     "inside": 0.11583333333333333,
+     "overlap": 0.9808333333333333,
+     "expected": 0.8390463042836231,
+     "expected_ci": [
+      0.8240932590208973,
+      0.8528853384409565
+     ],
+     "median_width_x": 5.698648976520959
+    },
+    "cov95": {
+     "inside": 0.3431666666666667,
+     "overlap": 0.998,
+     "expected": 0.958409840606675,
+     "expected_ci": [
+      0.9511673685360992,
+      0.9647759344197286
+     ],
+     "median_width_x": 12.601906092937817
+    },
+    "cov95m": {
+     "inside": 0.4141666666666667,
+     "overlap": 0.9983333333333334,
+     "expected": 0.9740579383831485,
+     "expected_ci": [
+      0.9689106174619206,
+      0.9783592183269673
+     ],
+     "median_width_x": 16.351254909454845
+    }
+   }
+  ],
+  "mae_diff_50_vs_raw": -0.03665929726338537,
+  "mae_diff_50_vs_raw_ci": [
+   -0.060711964544609,
+   -0.013726019877163235
+  ],
+  "repeats": 12,
+  "points": [
+   {
+    "id": "astropy__astropy-12907",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.1
+   },
+   {
+    "id": "astropy__astropy-13033",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.8
+   },
+   {
+    "id": "astropy__astropy-13236",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 24.3
+   },
+   {
+    "id": "astropy__astropy-13398",
+    "b": 2,
+    "raw": 240.0,
+    "cal": 126.7
+   },
+   {
+    "id": "astropy__astropy-13453",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.8
+   },
+   {
+    "id": "astropy__astropy-13579",
+    "b": 2,
+    "raw": 45.0,
+    "cal": 34.0
+   },
+   {
+    "id": "astropy__astropy-13977",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 31.6
+   },
+   {
+    "id": "astropy__astropy-14096",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.2
+   },
+   {
+    "id": "astropy__astropy-14182",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.0
+   },
+   {
+    "id": "astropy__astropy-14309",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "astropy__astropy-14365",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.2
+   },
+   {
+    "id": "astropy__astropy-14369",
+    "b": 2,
+    "raw": 45.0,
+    "cal": 31.1
+   },
+   {
+    "id": "astropy__astropy-14508",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 22.9
+   },
+   {
+    "id": "astropy__astropy-14539",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 11.8
+   },
+   {
+    "id": "astropy__astropy-14598",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 52.2
+   },
+   {
+    "id": "astropy__astropy-14995",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.3
+   },
+   {
+    "id": "astropy__astropy-7166",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 14.1
+   },
+   {
+    "id": "astropy__astropy-7336",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.3
+   },
+   {
+    "id": "astropy__astropy-7606",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 11.8
+   },
+   {
+    "id": "astropy__astropy-7671",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.4
+   },
+   {
+    "id": "astropy__astropy-8707",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 24.3
+   },
+   {
+    "id": "astropy__astropy-8872",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 18.5
+   },
+   {
+    "id": "django__django-10097",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-10554",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 74.0
+   },
+   {
+    "id": "django__django-10880",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.7
+   },
+   {
+    "id": "django__django-10914",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-10973",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.0
+   },
+   {
+    "id": "django__django-10999",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-11066",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 5.3
+   },
+   {
+    "id": "django__django-11087",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 82.1
+   },
+   {
+    "id": "django__django-11095",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-11099",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "django__django-11119",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.7
+   },
+   {
+    "id": "django__django-11133",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 5.3
+   },
+   {
+    "id": "django__django-11138",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 74.0
+   },
+   {
+    "id": "django__django-11141",
+    "b": 1,
+    "raw": 35.0,
+    "cal": 25.8
+   },
+   {
+    "id": "django__django-11149",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-11163",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "django__django-11179",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-11206",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-11211",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 35.2
+   },
+   {
+    "id": "django__django-11239",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-11265",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 54.7
+   },
+   {
+    "id": "django__django-11276",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-11292",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.9
+   },
+   {
+    "id": "django__django-11299",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 22.6
+   },
+   {
+    "id": "django__django-11333",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.0
+   },
+   {
+    "id": "django__django-11400",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.0
+   },
+   {
+    "id": "django__django-11433",
+    "b": 0,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-11451",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.0
+   },
+   {
+    "id": "django__django-11477",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.6
+   },
+   {
+    "id": "django__django-11490",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-11532",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-11551",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-11555",
+    "b": 0,
+    "raw": 45.0,
+    "cal": 35.2
+   },
+   {
+    "id": "django__django-11603",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-11728",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-11734",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 72.5
+   },
+   {
+    "id": "django__django-11740",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-11749",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 30.0
+   },
+   {
+    "id": "django__django-11790",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-11815",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-11820",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-11848",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.6
+   },
+   {
+    "id": "django__django-11880",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-11885",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 82.1
+   },
+   {
+    "id": "django__django-11951",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 10.8
+   },
+   {
+    "id": "django__django-11964",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 19.9
+   },
+   {
+    "id": "django__django-11999",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-12039",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.2
+   },
+   {
+    "id": "django__django-12050",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.5
+   },
+   {
+    "id": "django__django-12125",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-12143",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-12155",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-12193",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-12209",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 23.9
+   },
+   {
+    "id": "django__django-12262",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-12273",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.0
+   },
+   {
+    "id": "django__django-12276",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-12304",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-12308",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-12325",
+    "b": 2,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-12406",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 45.2
+   },
+   {
+    "id": "django__django-12419",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "django__django-12663",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-12708",
+    "b": 2,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-12713",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-12741",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-12754",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "django__django-12774",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-12858",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-12965",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-13012",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-13023",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-13028",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-13033",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.4
+   },
+   {
+    "id": "django__django-13089",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-13109",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-13112",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 20.6
+   },
+   {
+    "id": "django__django-13121",
+    "b": 1,
+    "raw": 150.0,
+    "cal": 99.5
+   },
+   {
+    "id": "django__django-13128",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 72.3
+   },
+   {
+    "id": "django__django-13158",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-13195",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-13212",
+    "b": 2,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-13279",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.2
+   },
+   {
+    "id": "django__django-13297",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 22.6
+   },
+   {
+    "id": "django__django-13315",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 35.2
+   },
+   {
+    "id": "django__django-13343",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-13344",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-13346",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 49.6
+   },
+   {
+    "id": "django__django-13363",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-13401",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 31.8
+   },
+   {
+    "id": "django__django-13406",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 24.9
+   },
+   {
+    "id": "django__django-13410",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-13417",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 17.5
+   },
+   {
+    "id": "django__django-13449",
+    "b": 2,
+    "raw": 45.0,
+    "cal": 35.2
+   },
+   {
+    "id": "django__django-13512",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-13513",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 35.2
+   },
+   {
+    "id": "django__django-13516",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-13551",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-13568",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "django__django-13569",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.9
+   },
+   {
+    "id": "django__django-13590",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-13658",
+    "b": 1,
+    "raw": 8.0,
+    "cal": 7.7
+   },
+   {
+    "id": "django__django-13670",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-13741",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-13786",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-13794",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-13807",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "django__django-13809",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-13810",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-13820",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.5
+   },
+   {
+    "id": "django__django-13821",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-13837",
+    "b": 2,
+    "raw": 30.0,
+    "cal": 23.9
+   },
+   {
+    "id": "django__django-13925",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-13933",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-13964",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 24.9
+   },
+   {
+    "id": "django__django-14007",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "django__django-14011",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 76.3
+   },
+   {
+    "id": "django__django-14017",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.6
+   },
+   {
+    "id": "django__django-14034",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 29.4
+   },
+   {
+    "id": "django__django-14053",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-14089",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 5.2
+   },
+   {
+    "id": "django__django-14122",
+    "b": 1,
+    "raw": 35.0,
+    "cal": 26.4
+   },
+   {
+    "id": "django__django-14140",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-14155",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.0
+   },
+   {
+    "id": "django__django-14170",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "django__django-14238",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-14311",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-14315",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-14349",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.5
+   },
+   {
+    "id": "django__django-14351",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 82.1
+   },
+   {
+    "id": "django__django-14373",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.7
+   },
+   {
+    "id": "django__django-14376",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "django__django-14404",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-14434",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "django__django-14493",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-14500",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-14534",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-14539",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.5
+   },
+   {
+    "id": "django__django-14559",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-14580",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-14608",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-14631",
+    "b": 2,
+    "raw": 75.0,
+    "cal": 50.5
+   },
+   {
+    "id": "django__django-14672",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-14725",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-14752",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-14765",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-14771",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "django__django-14787",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-14792",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-14855",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "django__django-14915",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.0
+   },
+   {
+    "id": "django__django-14999",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 17.5
+   },
+   {
+    "id": "django__django-15022",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-15037",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 30.0
+   },
+   {
+    "id": "django__django-15098",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.2
+   },
+   {
+    "id": "django__django-15103",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-15104",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "django__django-15127",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-15128",
+    "b": 2,
+    "raw": 90.0,
+    "cal": 59.3
+   },
+   {
+    "id": "django__django-15161",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-15252",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "django__django-15268",
+    "b": 2,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-15277",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-15278",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.2
+   },
+   {
+    "id": "django__django-15280",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.0
+   },
+   {
+    "id": "django__django-15315",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "django__django-15368",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-15375",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.0
+   },
+   {
+    "id": "django__django-15380",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.3
+   },
+   {
+    "id": "django__django-15382",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-15467",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-15499",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 11.3
+   },
+   {
+    "id": "django__django-15503",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.0
+   },
+   {
+    "id": "django__django-15525",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.2
+   },
+   {
+    "id": "django__django-15554",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 82.1
+   },
+   {
+    "id": "django__django-15561",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.6
+   },
+   {
+    "id": "django__django-15563",
+    "b": 1,
+    "raw": 90.0,
+    "cal": 58.1
+   },
+   {
+    "id": "django__django-15569",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-15572",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 10.1
+   },
+   {
+    "id": "django__django-15629",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 74.0
+   },
+   {
+    "id": "django__django-15695",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.9
+   },
+   {
+    "id": "django__django-15731",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-15732",
+    "b": 1,
+    "raw": 90.0,
+    "cal": 57.4
+   },
+   {
+    "id": "django__django-15741",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-15814",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-15851",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.0
+   },
+   {
+    "id": "django__django-15863",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-15916",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 45.2
+   },
+   {
+    "id": "django__django-15930",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-15957",
+    "b": 2,
+    "raw": 240.0,
+    "cal": 149.1
+   },
+   {
+    "id": "django__django-15973",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.6
+   },
+   {
+    "id": "django__django-15987",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-16032",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.0
+   },
+   {
+    "id": "django__django-16082",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-16100",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-16116",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-16136",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.0
+   },
+   {
+    "id": "django__django-16139",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-16145",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "django__django-16255",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-16256",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 33.0
+   },
+   {
+    "id": "django__django-16263",
+    "b": 2,
+    "raw": 150.0,
+    "cal": 99.5
+   },
+   {
+    "id": "django__django-16315",
+    "b": 1,
+    "raw": 50.0,
+    "cal": 35.6
+   },
+   {
+    "id": "django__django-16333",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "django__django-16429",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-16454",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 22.6
+   },
+   {
+    "id": "django__django-16485",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-16493",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "django__django-16502",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 49.6
+   },
+   {
+    "id": "django__django-16527",
+    "b": 1,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "django__django-16560",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-16569",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.8
+   },
+   {
+    "id": "django__django-16595",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-16612",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "django__django-16631",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 41.5
+   },
+   {
+    "id": "django__django-16642",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "django__django-16661",
+    "b": 1,
+    "raw": 90.0,
+    "cal": 64.1
+   },
+   {
+    "id": "django__django-16662",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "django__django-16667",
+    "b": 1,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "django__django-16801",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-16819",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "django__django-16877",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.8
+   },
+   {
+    "id": "django__django-16899",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.1
+   },
+   {
+    "id": "django__django-16901",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 22.6
+   },
+   {
+    "id": "django__django-16938",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "django__django-16950",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "django__django-17029",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.0
+   },
+   {
+    "id": "django__django-17084",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "django__django-17087",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 11.5
+   },
+   {
+    "id": "django__django-7530",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.0
+   },
+   {
+    "id": "django__django-9296",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "matplotlib__matplotlib-13989",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 7.7
+   },
+   {
+    "id": "matplotlib__matplotlib-14623",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 33.5
+   },
+   {
+    "id": "matplotlib__matplotlib-20488",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 26.3
+   },
+   {
+    "id": "matplotlib__matplotlib-20676",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 22.0
+   },
+   {
+    "id": "matplotlib__matplotlib-20826",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 36.3
+   },
+   {
+    "id": "matplotlib__matplotlib-20859",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.9
+   },
+   {
+    "id": "matplotlib__matplotlib-21568",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 16.3
+   },
+   {
+    "id": "matplotlib__matplotlib-22719",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.7
+   },
+   {
+    "id": "matplotlib__matplotlib-22865",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 19.7
+   },
+   {
+    "id": "matplotlib__matplotlib-22871",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 24.0
+   },
+   {
+    "id": "matplotlib__matplotlib-23299",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 29.3
+   },
+   {
+    "id": "matplotlib__matplotlib-23314",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 7.5
+   },
+   {
+    "id": "matplotlib__matplotlib-23412",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "matplotlib__matplotlib-23476",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 19.7
+   },
+   {
+    "id": "matplotlib__matplotlib-24026",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.5
+   },
+   {
+    "id": "matplotlib__matplotlib-24149",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.7
+   },
+   {
+    "id": "matplotlib__matplotlib-24177",
+    "b": 0,
+    "raw": 60.0,
+    "cal": 41.6
+   },
+   {
+    "id": "matplotlib__matplotlib-24570",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 10.0
+   },
+   {
+    "id": "matplotlib__matplotlib-24627",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.1
+   },
+   {
+    "id": "matplotlib__matplotlib-24637",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 13.8
+   },
+   {
+    "id": "matplotlib__matplotlib-24870",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 26.5
+   },
+   {
+    "id": "matplotlib__matplotlib-24970",
+    "b": 1,
+    "raw": 35.0,
+    "cal": 21.5
+   },
+   {
+    "id": "matplotlib__matplotlib-25122",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 13.8
+   },
+   {
+    "id": "matplotlib__matplotlib-25287",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 13.6
+   },
+   {
+    "id": "matplotlib__matplotlib-25311",
+    "b": 0,
+    "raw": 35.0,
+    "cal": 23.6
+   },
+   {
+    "id": "matplotlib__matplotlib-25332",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 20.9
+   },
+   {
+    "id": "matplotlib__matplotlib-25479",
+    "b": 0,
+    "raw": 45.0,
+    "cal": 30.9
+   },
+   {
+    "id": "matplotlib__matplotlib-25775",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 70.2
+   },
+   {
+    "id": "matplotlib__matplotlib-25960",
+    "b": 1,
+    "raw": 90.0,
+    "cal": 55.2
+   },
+   {
+    "id": "matplotlib__matplotlib-26113",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 10.7
+   },
+   {
+    "id": "matplotlib__matplotlib-26208",
+    "b": 0,
+    "raw": 75.0,
+    "cal": 50.4
+   },
+   {
+    "id": "matplotlib__matplotlib-26291",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.7
+   },
+   {
+    "id": "matplotlib__matplotlib-26342",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 13.6
+   },
+   {
+    "id": "matplotlib__matplotlib-26466",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.1
+   },
+   {
+    "id": "mwaskom__seaborn-3069",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.5
+   },
+   {
+    "id": "mwaskom__seaborn-3187",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.1
+   },
+   {
+    "id": "pallets__flask-5014",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 6.9
+   },
+   {
+    "id": "psf__requests-1142",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 19.0
+   },
+   {
+    "id": "psf__requests-1724",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 11.8
+   },
+   {
+    "id": "psf__requests-1766",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.5
+   },
+   {
+    "id": "psf__requests-1921",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 14.7
+   },
+   {
+    "id": "psf__requests-2317",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.2
+   },
+   {
+    "id": "psf__requests-2931",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 22.2
+   },
+   {
+    "id": "psf__requests-5414",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 10.2
+   },
+   {
+    "id": "psf__requests-6028",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.1
+   },
+   {
+    "id": "pydata__xarray-2905",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 14.4
+   },
+   {
+    "id": "pydata__xarray-3095",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "pydata__xarray-3151",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 19.2
+   },
+   {
+    "id": "pydata__xarray-3305",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.4
+   },
+   {
+    "id": "pydata__xarray-3677",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 8.6
+   },
+   {
+    "id": "pydata__xarray-3993",
+    "b": 2,
+    "raw": 30.0,
+    "cal": 24.2
+   },
+   {
+    "id": "pydata__xarray-4075",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.6
+   },
+   {
+    "id": "pydata__xarray-4094",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 21.1
+   },
+   {
+    "id": "pydata__xarray-4356",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 18.2
+   },
+   {
+    "id": "pydata__xarray-4629",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "pydata__xarray-4687",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.6
+   },
+   {
+    "id": "pydata__xarray-4695",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.3
+   },
+   {
+    "id": "pydata__xarray-4966",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "pydata__xarray-6461",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 10.4
+   },
+   {
+    "id": "pydata__xarray-6599",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.6
+   },
+   {
+    "id": "pydata__xarray-6721",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.8
+   },
+   {
+    "id": "pydata__xarray-6744",
+    "b": 1,
+    "raw": 35.0,
+    "cal": 28.4
+   },
+   {
+    "id": "pydata__xarray-6938",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 35.0
+   },
+   {
+    "id": "pydata__xarray-6992",
+    "b": 3,
+    "raw": 120.0,
+    "cal": 81.4
+   },
+   {
+    "id": "pydata__xarray-7229",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "pydata__xarray-7233",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 16.9
+   },
+   {
+    "id": "pydata__xarray-7393",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 29.9
+   },
+   {
+    "id": "pylint-dev__pylint-4551",
+    "b": 2,
+    "raw": 240.0,
+    "cal": 115.7
+   },
+   {
+    "id": "pylint-dev__pylint-4604",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.2
+   },
+   {
+    "id": "pylint-dev__pylint-4661",
+    "b": 1,
+    "raw": 35.0,
+    "cal": 26.5
+   },
+   {
+    "id": "pylint-dev__pylint-4970",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.5
+   },
+   {
+    "id": "pylint-dev__pylint-6386",
+    "b": 1,
+    "raw": 50.0,
+    "cal": 32.0
+   },
+   {
+    "id": "pylint-dev__pylint-6528",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 41.4
+   },
+   {
+    "id": "pylint-dev__pylint-6903",
+    "b": 0,
+    "raw": 12.0,
+    "cal": 9.9
+   },
+   {
+    "id": "pylint-dev__pylint-7080",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 15.9
+   },
+   {
+    "id": "pylint-dev__pylint-7277",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 13.0
+   },
+   {
+    "id": "pylint-dev__pylint-8898",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 34.2
+   },
+   {
+    "id": "pytest-dev__pytest-10051",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.6
+   },
+   {
+    "id": "pytest-dev__pytest-10081",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.3
+   },
+   {
+    "id": "pytest-dev__pytest-10356",
+    "b": 2,
+    "raw": 45.0,
+    "cal": 32.8
+   },
+   {
+    "id": "pytest-dev__pytest-5262",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.6
+   },
+   {
+    "id": "pytest-dev__pytest-5631",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.6
+   },
+   {
+    "id": "pytest-dev__pytest-5787",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 72.0
+   },
+   {
+    "id": "pytest-dev__pytest-5809",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.1
+   },
+   {
+    "id": "pytest-dev__pytest-5840",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.8
+   },
+   {
+    "id": "pytest-dev__pytest-6197",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 42.5
+   },
+   {
+    "id": "pytest-dev__pytest-6202",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.6
+   },
+   {
+    "id": "pytest-dev__pytest-7205",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.6
+   },
+   {
+    "id": "pytest-dev__pytest-7236",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.7
+   },
+   {
+    "id": "pytest-dev__pytest-7324",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.7
+   },
+   {
+    "id": "pytest-dev__pytest-7432",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.8
+   },
+   {
+    "id": "pytest-dev__pytest-7490",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 31.2
+   },
+   {
+    "id": "pytest-dev__pytest-7521",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.6
+   },
+   {
+    "id": "pytest-dev__pytest-7571",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "pytest-dev__pytest-7982",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.2
+   },
+   {
+    "id": "pytest-dev__pytest-8399",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.5
+   },
+   {
+    "id": "scikit-learn__scikit-learn-10297",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "scikit-learn__scikit-learn-10844",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 18.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-10908",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 10.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-11310",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-11578",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 21.9
+   },
+   {
+    "id": "scikit-learn__scikit-learn-12585",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.9
+   },
+   {
+    "id": "scikit-learn__scikit-learn-12682",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 42.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-12973",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.7
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13124",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 33.1
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13135",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 10.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13142",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 14.2
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13328",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 10.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13439",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 5.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13496",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 17.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-13779",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14053",
+    "b": 1,
+    "raw": 12.0,
+    "cal": 11.2
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14087",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.9
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14141",
+    "b": 0,
+    "raw": 5.0,
+    "cal": 5.5
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14496",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.8
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14629",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 23.7
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14710",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14894",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-14983",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-15100",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.7
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25102",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 87.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25232",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 17.3
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25747",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.6
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25931",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 25.8
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25973",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 22.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-26194",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 25.7
+   },
+   {
+    "id": "scikit-learn__scikit-learn-26323",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 14.0
+   },
+   {
+    "id": "scikit-learn__scikit-learn-9288",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 33.0
+   },
+   {
+    "id": "sphinx-doc__sphinx-10323",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 14.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-10435",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 19.0
+   },
+   {
+    "id": "sphinx-doc__sphinx-10449",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 20.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-10466",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 10.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-10614",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 39.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-10673",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 60.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-11445",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 27.3
+   },
+   {
+    "id": "sphinx-doc__sphinx-11510",
+    "b": 2,
+    "raw": 75.0,
+    "cal": 42.7
+   },
+   {
+    "id": "sphinx-doc__sphinx-7440",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 13.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-7454",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 18.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-7462",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 10.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-7590",
+    "b": 3,
+    "raw": 240.0,
+    "cal": 105.9
+   },
+   {
+    "id": "sphinx-doc__sphinx-7748",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 60.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-7757",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 20.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-7889",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 11.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-7910",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 10.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-7985",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 27.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-8035",
+    "b": 1,
+    "raw": 90.0,
+    "cal": 56.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-8056",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 27.3
+   },
+   {
+    "id": "sphinx-doc__sphinx-8120",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 17.0
+   },
+   {
+    "id": "sphinx-doc__sphinx-8265",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 20.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-8269",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 8.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-8459",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-8475",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.0
+   },
+   {
+    "id": "sphinx-doc__sphinx-8548",
+    "b": 2,
+    "raw": 90.0,
+    "cal": 55.3
+   },
+   {
+    "id": "sphinx-doc__sphinx-8551",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 47.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-8593",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 35.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-8595",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-8621",
+    "b": 0,
+    "raw": 30.0,
+    "cal": 20.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-8638",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-8721",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-9229",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 34.9
+   },
+   {
+    "id": "sphinx-doc__sphinx-9230",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 14.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-9258",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 12.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-9281",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 10.4
+   },
+   {
+    "id": "sphinx-doc__sphinx-9320",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 7.3
+   },
+   {
+    "id": "sphinx-doc__sphinx-9367",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 7.1
+   },
+   {
+    "id": "sphinx-doc__sphinx-9461",
+    "b": 2,
+    "raw": 150.0,
+    "cal": 78.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-9591",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 17.3
+   },
+   {
+    "id": "sphinx-doc__sphinx-9602",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 47.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-9658",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 27.8
+   },
+   {
+    "id": "sphinx-doc__sphinx-9673",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 14.5
+   },
+   {
+    "id": "sphinx-doc__sphinx-9698",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 6.0
+   },
+   {
+    "id": "sphinx-doc__sphinx-9711",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.7
+   },
+   {
+    "id": "sympy__sympy-11618",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.0
+   },
+   {
+    "id": "sympy__sympy-12096",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.5
+   },
+   {
+    "id": "sympy__sympy-12419",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.5
+   },
+   {
+    "id": "sympy__sympy-12481",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 18.6
+   },
+   {
+    "id": "sympy__sympy-12489",
+    "b": 2,
+    "raw": 90.0,
+    "cal": 56.0
+   },
+   {
+    "id": "sympy__sympy-13031",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 30.9
+   },
+   {
+    "id": "sympy__sympy-13091",
+    "b": 1,
+    "raw": 75.0,
+    "cal": 53.1
+   },
+   {
+    "id": "sympy__sympy-13372",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 11.6
+   },
+   {
+    "id": "sympy__sympy-13480",
+    "b": 0,
+    "raw": 3.0,
+    "cal": 3.5
+   },
+   {
+    "id": "sympy__sympy-13551",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 39.2
+   },
+   {
+    "id": "sympy__sympy-13615",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.4
+   },
+   {
+    "id": "sympy__sympy-13647",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.4
+   },
+   {
+    "id": "sympy__sympy-13757",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.2
+   },
+   {
+    "id": "sympy__sympy-13798",
+    "b": 1,
+    "raw": 30.0,
+    "cal": 24.1
+   },
+   {
+    "id": "sympy__sympy-13852",
+    "b": 2,
+    "raw": 60.0,
+    "cal": 38.2
+   },
+   {
+    "id": "sympy__sympy-13877",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 77.0
+   },
+   {
+    "id": "sympy__sympy-13878",
+    "b": 3,
+    "raw": 240.0,
+    "cal": 119.3
+   },
+   {
+    "id": "sympy__sympy-13974",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 70.5
+   },
+   {
+    "id": "sympy__sympy-14248",
+    "b": 2,
+    "raw": 90.0,
+    "cal": 62.1
+   },
+   {
+    "id": "sympy__sympy-14531",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.2
+   },
+   {
+    "id": "sympy__sympy-14711",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.7
+   },
+   {
+    "id": "sympy__sympy-14976",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 14.9
+   },
+   {
+    "id": "sympy__sympy-15017",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "sympy__sympy-15345",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.6
+   },
+   {
+    "id": "sympy__sympy-15349",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.2
+   },
+   {
+    "id": "sympy__sympy-15599",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "sympy__sympy-15809",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.8
+   },
+   {
+    "id": "sympy__sympy-15875",
+    "b": 0,
+    "raw": 45.0,
+    "cal": 34.2
+   },
+   {
+    "id": "sympy__sympy-15976",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 29.3
+   },
+   {
+    "id": "sympy__sympy-16450",
+    "b": 0,
+    "raw": 25.0,
+    "cal": 18.6
+   },
+   {
+    "id": "sympy__sympy-16597",
+    "b": 2,
+    "raw": 90.0,
+    "cal": 56.0
+   },
+   {
+    "id": "sympy__sympy-16766",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "sympy__sympy-16792",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 27.4
+   },
+   {
+    "id": "sympy__sympy-16886",
+    "b": 0,
+    "raw": 3.0,
+    "cal": 3.7
+   },
+   {
+    "id": "sympy__sympy-17139",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 11.6
+   },
+   {
+    "id": "sympy__sympy-17318",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.2
+   },
+   {
+    "id": "sympy__sympy-17630",
+    "b": 2,
+    "raw": 50.0,
+    "cal": 32.9
+   },
+   {
+    "id": "sympy__sympy-17655",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.3
+   },
+   {
+    "id": "sympy__sympy-18189",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.7
+   },
+   {
+    "id": "sympy__sympy-18199",
+    "b": 2,
+    "raw": 120.0,
+    "cal": 67.5
+   },
+   {
+    "id": "sympy__sympy-18211",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 14.9
+   },
+   {
+    "id": "sympy__sympy-18698",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 39.2
+   },
+   {
+    "id": "sympy__sympy-18763",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.5
+   },
+   {
+    "id": "sympy__sympy-19040",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 30.9
+   },
+   {
+    "id": "sympy__sympy-19346",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.5
+   },
+   {
+    "id": "sympy__sympy-19495",
+    "b": 0,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "sympy__sympy-19637",
+    "b": 0,
+    "raw": 8.0,
+    "cal": 8.0
+   },
+   {
+    "id": "sympy__sympy-19783",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.7
+   },
+   {
+    "id": "sympy__sympy-19954",
+    "b": 0,
+    "raw": 40.0,
+    "cal": 27.4
+   },
+   {
+    "id": "sympy__sympy-20154",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 8.1
+   },
+   {
+    "id": "sympy__sympy-20428",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 27.4
+   },
+   {
+    "id": "sympy__sympy-20438",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 79.6
+   },
+   {
+    "id": "sympy__sympy-20590",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 15.5
+   },
+   {
+    "id": "sympy__sympy-20801",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 14.9
+   },
+   {
+    "id": "sympy__sympy-20916",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 16.8
+   },
+   {
+    "id": "sympy__sympy-21379",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 32.2
+   },
+   {
+    "id": "sympy__sympy-21596",
+    "b": 1,
+    "raw": 120.0,
+    "cal": 79.6
+   },
+   {
+    "id": "sympy__sympy-21612",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.5
+   },
+   {
+    "id": "sympy__sympy-21847",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.4
+   },
+   {
+    "id": "sympy__sympy-21930",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 13.4
+   },
+   {
+    "id": "sympy__sympy-22080",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.5
+   },
+   {
+    "id": "sympy__sympy-22456",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.2
+   },
+   {
+    "id": "sympy__sympy-22714",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.5
+   },
+   {
+    "id": "sympy__sympy-22914",
+    "b": 1,
+    "raw": 8.0,
+    "cal": 7.7
+   },
+   {
+    "id": "sympy__sympy-23262",
+    "b": 1,
+    "raw": 10.0,
+    "cal": 9.7
+   },
+   {
+    "id": "sympy__sympy-23413",
+    "b": 1,
+    "raw": 40.0,
+    "cal": 30.7
+   },
+   {
+    "id": "sympy__sympy-23534",
+    "b": 0,
+    "raw": 10.0,
+    "cal": 9.4
+   },
+   {
+    "id": "sympy__sympy-23824",
+    "b": 1,
+    "raw": 20.0,
+    "cal": 17.2
+   },
+   {
+    "id": "sympy__sympy-23950",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 12.2
+   },
+   {
+    "id": "sympy__sympy-24066",
+    "b": 1,
+    "raw": 25.0,
+    "cal": 20.7
+   },
+   {
+    "id": "sympy__sympy-24213",
+    "b": 1,
+    "raw": 15.0,
+    "cal": 11.6
+   },
+   {
+    "id": "sympy__sympy-24443",
+    "b": 1,
+    "raw": 45.0,
+    "cal": 30.2
+   },
+   {
+    "id": "sympy__sympy-24539",
+    "b": 0,
+    "raw": 15.0,
+    "cal": 13.5
+   },
+   {
+    "id": "sympy__sympy-24562",
+    "b": 0,
+    "raw": 20.0,
+    "cal": 15.5
+   },
+   {
+    "id": "sympy__sympy-24661",
+    "b": 1,
+    "raw": 60.0,
+    "cal": 40.5
+   }
+  ],
+  "misses": [
+   {
+    "id": "matplotlib__matplotlib-26208",
+    "repo": "matplotlib/matplotlib",
+    "title": "[Bug]: dataLims get replaced by inf for charts with twinx if ax1 is a stackplot",
+    "truth": "<15m",
+    "raw": 75.0,
+    "cal": 50.4,
+    "gap": 1,
+    "lines": 2
+   },
+   {
+    "id": "pydata__xarray-6992",
+    "repo": "pydata/xarray",
+    "title": "index refactor: more `_coord_names` than `_variables` on Dataset",
+    "truth": ">4h",
+    "raw": 120.0,
+    "cal": 81.4,
+    "gap": 1,
+    "lines": 123
+   },
+   {
+    "id": "django__django-13212",
+    "repo": "django/django",
+    "title": "Make validators include the provided value in ValidationError",
+    "truth": "1-4h",
+    "raw": 25.0,
+    "cal": 21.2,
+    "gap": 1,
+    "lines": 44
+   },
+   {
+    "id": "matplotlib__matplotlib-24177",
+    "repo": "matplotlib/matplotlib",
+    "title": "[Bug]: ax.hist density not auto-scaled when using histtype='step'",
+    "truth": "<15m",
+    "raw": 60.0,
+    "cal": 41.6,
+    "gap": 1,
+    "lines": 2
+   },
+   {
+    "id": "django__django-12708",
+    "repo": "django/django",
+    "title": "Migration crashes deleting an index_together if there is a unique_together on the same fields",
+    "truth": "1-4h",
+    "raw": 30.0,
+    "cal": 23.2,
+    "gap": 1,
+    "lines": 7
+   },
+   {
+    "id": "django__django-15268",
+    "repo": "django/django",
+    "title": "Optimize multiple AlterFooTogether operations into one",
+    "truth": "1-4h",
+    "raw": 30.0,
+    "cal": 23.2,
+    "gap": 1,
+    "lines": 13
+   },
+   {
+    "id": "django__django-13837",
+    "repo": "django/django",
+    "title": "Allow autoreloading of `python -m pkg_other_than_django runserver`",
+    "truth": "1-4h",
+    "raw": 30.0,
+    "cal": 23.9,
+    "gap": 1,
+    "lines": 10
+   },
+   {
+    "id": "pydata__xarray-3993",
+    "repo": "pydata/xarray",
+    "title": "DataArray.integrate has a 'dim' arg, but Dataset.integrate has a 'coord' arg",
+    "truth": "1-4h",
+    "raw": 30.0,
+    "cal": 24.2,
+    "gap": 1,
+    "lines": 49
+   }
+  ],
+  "n_misses_100": 158,
+  "example": {
+   "id": "pylint-dev__pylint-4551",
+   "repo": "pylint-dev/pylint",
+   "title": "Use Python type hints for UML generation",
+   "truth": "1-4h",
+   "raw": 240.0,
+   "cal": 115.7,
+   "lo80": 56.5,
+   "hi80": 263.2,
+   "files": 4,
+   "lines": 126
+  },
+  "fitted_all": {
+   "sigma": 0.5716798324759118,
+   "tau": 0.17565495094094105,
+   "b": 0.8213350541320323,
+   "c": 0.6551009024610891
+  }
+ },
+ "coverage": {
+  "orgs": 200,
+  "labels": 50,
+  "coverage": 0.825,
+  "coverage_ci": [
+   0.7663556880107202,
+   0.8713948496544538
+  ],
+  "naive_coverage": 0.045,
+  "naive_coverage_ci": [
+   0.02385254288504434,
+   0.08329670438371192
+  ],
+  "median_rel_width": 0.3306480294623224,
+  "abs_err": {
+   "flat": {
+    "median": 0.8664132511992345,
+    "ci": [
+     0.8616446203695476,
+     0.8708856884915268
+    ]
+   },
+   "raw": {
+    "median": 0.28886089260913045,
+    "ci": [
+     0.27361520503915265,
+     0.30338327808474086
+    ]
+   },
+   "cal": {
+    "median": 0.08744769984916834,
+    "ci": [
+     0.07570588163372505,
+     0.0978484319509203
+    ]
+   }
+  }
+ },
+ "labelling": {
+  "seeds": 60,
+  "start": 10,
+  "step": 10,
+  "stop": 150,
+  "active": [
+   {
+    "n": 10,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0
+   },
+   {
+    "n": 20,
+    "p25": 0.3522767559436039,
+    "p50": 0.47558605035405555,
+    "p75": 0.6471608863994986
+   },
+   {
+    "n": 30,
+    "p25": 0.25296419762929834,
+    "p50": 0.3607578975394673,
+    "p75": 0.46705667074886936
+   },
+   {
+    "n": 40,
+    "p25": 0.2127722576651067,
+    "p50": 0.3206648999198263,
+    "p75": 0.3881271089468943
+   },
+   {
+    "n": 50,
+    "p25": 0.1804339509396711,
+    "p50": 0.26704003462060566,
+    "p75": 0.3411007240318463
+   },
+   {
+    "n": 60,
+    "p25": 0.16186055221343482,
+    "p50": 0.24203014254120864,
+    "p75": 0.3109699751871907
+   },
+   {
+    "n": 70,
+    "p25": 0.15377895739929848,
+    "p50": 0.22151145605112238,
+    "p75": 0.2822347383235844
+   },
+   {
+    "n": 80,
+    "p25": 0.14582102658113533,
+    "p50": 0.20032977699163168,
+    "p75": 0.26037630800736494
+   },
+   {
+    "n": 90,
+    "p25": 0.13205864559403047,
+    "p50": 0.1825617658337495,
+    "p75": 0.23595661450971064
+   },
+   {
+    "n": 100,
+    "p25": 0.12885243545323383,
+    "p50": 0.16850209996165627,
+    "p75": 0.22756920960927476
+   },
+   {
+    "n": 110,
+    "p25": 0.11850246423146443,
+    "p50": 0.1612089942521372,
+    "p75": 0.2164853641446575
+   },
+   {
+    "n": 120,
+    "p25": 0.11531403231022962,
+    "p50": 0.15415264443660248,
+    "p75": 0.201903726812463
+   },
+   {
+    "n": 130,
+    "p25": 0.10898064215676864,
+    "p50": 0.14758992315090932,
+    "p75": 0.19683116763542635
+   },
+   {
+    "n": 140,
+    "p25": 0.10414622005246217,
+    "p50": 0.14363315339572363,
+    "p75": 0.18641879080051982
+   },
+   {
+    "n": 150,
+    "p25": 0.09836454093916404,
+    "p50": 0.13975130163244764,
+    "p75": 0.1768945093228816
+   }
+  ],
+  "random": [
+   {
+    "n": 10,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 1.0
+   },
+   {
+    "n": 20,
+    "p25": 0.5043948299864862,
+    "p50": 0.686274702498979,
+    "p75": 0.9529368349985406
+   },
+   {
+    "n": 30,
+    "p25": 0.43514340095639786,
+    "p50": 0.5056942710499075,
+    "p75": 0.6956823651218081
+   },
+   {
+    "n": 40,
+    "p25": 0.35583695382134894,
+    "p50": 0.4155096502595148,
+    "p75": 0.6192635946469844
+   },
+   {
+    "n": 50,
+    "p25": 0.2996693919521682,
+    "p50": 0.39755799129061276,
+    "p75": 0.5311666010435774
+   },
+   {
+    "n": 60,
+    "p25": 0.2684654009284886,
+    "p50": 0.3517535821110601,
+    "p75": 0.45136813922190977
+   },
+   {
+    "n": 70,
+    "p25": 0.2430281374611858,
+    "p50": 0.33685380318438646,
+    "p75": 0.422875286640289
+   },
+   {
+    "n": 80,
+    "p25": 0.2173826992165494,
+    "p50": 0.32304652706182146,
+    "p75": 0.417123270823792
+   },
+   {
+    "n": 90,
+    "p25": 0.20504426171673196,
+    "p50": 0.30081490244919684,
+    "p75": 0.40512696329888026
+   },
+   {
+    "n": 100,
+    "p25": 0.19265288143432358,
+    "p50": 0.2852064508615021,
+    "p75": 0.3848036351422057
+   },
+   {
+    "n": 110,
+    "p25": 0.1939452932345102,
+    "p50": 0.2761440292496781,
+    "p75": 0.3451798943734504
+   },
+   {
+    "n": 120,
+    "p25": 0.18804102286940205,
+    "p50": 0.2624941807988601,
+    "p75": 0.32817928130209617
+   },
+   {
+    "n": 130,
+    "p25": 0.1849790935366017,
+    "p50": 0.2494038617218039,
+    "p75": 0.326045509769476
+   },
+   {
+    "n": 140,
+    "p25": 0.16913677758119242,
+    "p50": 0.23049579809079984,
+    "p75": 0.3178159879712699
+   },
+   {
+    "n": 150,
+    "p25": 0.15359734343092665,
+    "p50": 0.22157676667627507,
+    "p75": 0.2964188055199221
+   }
+  ],
+  "labels_to_halve": {
+   "active": {
+    "median": 20.0,
+    "mean": 29.833333333333332
+   },
+   "random": {
+    "median": 35.0,
+    "mean": 48.5
+   }
+  },
+  "censored_at": 160,
+  "saving_mean": 0.27493601306101306,
+  "saving_mean_ci": [
+   0.20530947871572874,
+   0.3423059648684648
+  ],
+  "saving_of_means": 0.38487972508591073,
+  "saving_ci": [
+   0.3099119588010362,
+   0.4556998088643658
+  ],
+  "needed": {
+   "active": [
+    30,
+    20,
+    20,
+    30,
+    40,
+    30,
+    20,
+    20,
+    30,
+    50,
+    30,
+    40,
+    30,
+    20,
+    20,
+    30,
+    30,
+    130,
+    20,
+    20,
+    20,
+    20,
+    40,
+    30,
+    40,
+    20,
+    60,
+    20,
+    20,
+    20,
+    20,
+    40,
+    20,
+    20,
+    30,
+    20,
+    20,
+    20,
+    20,
+    30,
+    20,
+    30,
+    30,
+    20,
+    20,
+    20,
+    20,
+    70,
+    30,
+    50,
+    20,
+    20,
+    20,
+    20,
+    30,
+    20,
+    30,
+    40,
+    70,
+    20
+   ],
+   "random": [
+    40,
+    20,
+    20,
+    50,
+    60,
+    80,
+    30,
+    30,
+    130,
+    140,
+    20,
+    70,
+    80,
+    20,
+    30,
+    90,
+    60,
+    160,
+    20,
+    20,
+    30,
+    80,
+    60,
+    50,
+    60,
+    20,
+    160,
+    20,
+    20,
+    50,
+    20,
+    70,
+    20,
+    40,
+    40,
+    40,
+    50,
+    30,
+    20,
+    30,
+    20,
+    50,
+    60,
+    30,
+    20,
+    30,
+    30,
+    110,
+    30,
+    30,
+    30,
+    30,
+    30,
+    20,
+    40,
+    40,
+    40,
+    70,
+    90,
+    30
+   ]
+  }
+ },
+ "org": {
+  "interactions": 19997,
+  "classes": 40,
+  "rates": {
+   "Engineering": 95.0,
+   "Data & analytics": 85.0,
+   "Marketing & sales": 70.0,
+   "Finance & legal": 90.0,
+   "Operations & support": 48.0
+  },
+  "spend": {
+   "Engineering": 27818.0,
+   "Data & analytics": 11866.75,
+   "Marketing & sales": 19165.75,
+   "Finance & legal": 11281.25,
+   "Operations & support": 24867.5
+  },
+  "true": {
+   "Engineering": {
+    "hours": 9868.77396972973,
+    "value": 909715.5271243242,
+    "roi": 32.70240589274298
+   },
+   "Data & analytics": {
+    "hours": 3571.7292162974127,
+    "value": 291730.23338528007,
+    "roi": 24.583835792047534
+   },
+   "Marketing & sales": {
+    "hours": 3769.7345626450215,
+    "value": 244715.66938515153,
+    "roi": 12.768384716755229
+   },
+   "Finance & legal": {
+    "hours": 6771.523125903158,
+    "value": 598155.8313312843,
+    "roi": 53.02212355291162
+   },
+   "Operations & support": {
+    "hours": 5792.214038236573,
+    "value": 253158.77383535553,
+    "roi": 10.180306578279101
+   },
+   "Total": {
+    "hours": 29773.974912811893,
+    "value": 2297476.0350613957,
+    "roi": 24.18414919129778
+   }
+  },
+  "raw": {
+   "Engineering": {
+    "hours": 5240.266666666666,
+    "value": 470007.3333333333,
+    "roi": 16.8957988832171
+   },
+   "Data & analytics": {
+    "hours": 3405.55,
+    "value": 277605.0,
+    "roi": 23.393515494975457
+   },
+   "Marketing & sales": {
+    "hours": 4323.366666666667,
+    "value": 283469.9166666667,
+    "roi": 14.790442151581164
+   },
+   "Finance & legal": {
+    "hours": 4753.283333333334,
+    "value": 416514.25000000006,
+    "roi": 36.92093074792244
+   },
+   "Operations & support": {
+    "hours": 3409.3333333333335,
+    "value": 138780.5,
+    "roi": 5.580798230622298
+   },
+   "Total": {
+    "hours": 21131.8,
+    "value": 1586377.0,
+    "roi": 16.698837096082336
+   }
+  },
+  "flat": {
+   "Engineering": {
+    "hours": 818.0,
+    "value": 49892.0,
+    "roi": 1.7935149902940541
+   },
+   "Data & analytics": {
+    "hours": 1066.75,
+    "value": 78807.0,
+    "roi": 6.640992689658078
+   },
+   "Marketing & sales": {
+    "hours": 1165.75,
+    "value": 62436.75,
+    "roi": 3.2577253694741923
+   },
+   "Finance & legal": {
+    "hours": 1081.25,
+    "value": 86031.25,
+    "roi": 7.626038781163435
+   },
+   "Operations & support": {
+    "hours": 867.5,
+    "value": 16772.5,
+    "roi": 0.6744747159947723
+   },
+   "Total": {
+    "hours": 4999.25,
+    "value": 293939.5,
+    "roi": 3.09412442729811
+   }
+  },
+  "by_labels": [
+   {
+    "n": 25,
+    "corr": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 3587.5606107168514,
+       "p50": 4387.982300513676,
+       "p90": 5435.29691145721
+      },
+      "value": {
+       "p10": 293075.9019109324,
+       "p50": 361111.74554366246,
+       "p90": 450133.4874738629
+      },
+      "roi": {
+       "p10": 24.69723402877219,
+       "p50": 30.43055137621189,
+       "p90": 37.932330880305294
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 6599.189117394619,
+       "p50": 8549.261086876706,
+       "p90": 11189.422137048017
+      },
+      "value": {
+       "p10": 599104.9661524888,
+       "p50": 784361.803253287,
+       "p90": 1035177.1030195617
+      },
+      "roi": {
+       "p10": 21.536593793676353,
+       "p50": 28.19619682411701,
+       "p90": 37.212492020258885
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 5460.533017483044,
+       "p50": 6796.782550349037,
+       "p90": 8421.290991913454
+      },
+      "value": {
+       "p10": 480166.72157347394,
+       "p50": 600429.1795314134,
+       "p90": 746634.939272211
+      },
+      "roi": {
+       "p10": 42.56325509792567,
+       "p50": 53.22363918283996,
+       "p90": 66.18370652828463
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 4806.789434779424,
+       "p50": 5876.091341437539,
+       "p90": 7206.475206458364
+      },
+      "value": {
+       "p10": 317309.51043455966,
+       "p50": 392160.64390062774,
+       "p90": 485287.5144520855
+      },
+      "roi": {
+       "p10": 16.55607061735438,
+       "p50": 20.461533929046748,
+       "p90": 25.320559563392273
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 3836.0440970494633,
+       "p50": 4734.497294779076,
+       "p90": 5901.35134415113
+      },
+      "value": {
+       "p10": 159262.61665837423,
+       "p50": 202388.37014939566,
+       "p90": 258397.36451925425
+      },
+      "roi": {
+       "p10": 6.404448242017663,
+       "p50": 8.138669755680937,
+       "p90": 10.390966704302976
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 25370.328900057848,
+       "p50": 30606.490540320403,
+       "p90": 37004.61756776039
+      },
+      "value": {
+       "p10": 1933574.9420484286,
+       "p50": 2360455.1175942463,
+       "p90": 2877159.436943336
+      },
+      "roi": {
+       "p10": 20.35358112878184,
+       "p50": 24.847092135929984,
+       "p90": 30.286127910939673
+      }
+     }
+    },
+    "naive": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 4396.276831215586,
+       "p50": 4474.199483789579,
+       "p90": 4552.122136363572
+      },
+      "value": {
+       "p10": 361816.7806533248,
+       "p50": 368440.2061221142,
+       "p90": 375063.6315909036
+      },
+      "roi": {
+       "p10": 30.48996403002716,
+       "p50": 31.048113942074636,
+       "p90": 31.606263854122115
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 8604.882345312735,
+       "p50": 8814.396700512863,
+       "p90": 9023.911055712992
+      },
+      "value": {
+       "p10": 789645.8228047099,
+       "p50": 809549.686548722,
+       "p90": 829453.5502927342
+      },
+      "roi": {
+       "p10": 28.386146480865264,
+       "p50": 29.10164952723855,
+       "p90": 29.81715257361184
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 6816.848516513203,
+       "p50": 6939.5056470650115,
+       "p90": 7062.16277761682
+      },
+      "value": {
+       "p10": 602235.1164861883,
+       "p50": 613274.2582358511,
+       "p90": 624313.3999855138
+      },
+      "roi": {
+       "p10": 53.383722237002836,
+       "p50": 54.362261117859376,
+       "p90": 55.3407999987159
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 5846.968485952068,
+       "p50": 5946.95819557835,
+       "p90": 6046.947905204632
+      },
+      "value": {
+       "p10": 390122.0440166447,
+       "p50": 397121.32369048445,
+       "p90": 404120.6033643242
+      },
+      "roi": {
+       "p10": 20.35516710886058,
+       "p50": 20.720364383887112,
+       "p90": 21.085561658913644
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 4759.578712431469,
+       "p50": 4856.070169707621,
+       "p90": 4952.561626983773
+      },
+      "value": {
+       "p10": 203592.2781967105,
+       "p50": 208223.8681459658,
+       "p90": 212855.45809522108
+      },
+      "roi": {
+       "p10": 8.187082665998211,
+       "p50": 8.37333339282058,
+       "p90": 8.55958411964295
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 30740.748517044125,
+       "p50": 31031.130196653427,
+       "p90": 31321.511876262728
+      },
+      "value": {
+       "p10": 2371463.015996262,
+       "p50": 2396609.3427431374,
+       "p90": 2421755.669490013
+      },
+      "roi": {
+       "p10": 24.962965665479064,
+       "p50": 25.227665931500905,
+       "p90": 25.492366197522745
+      }
+     }
+    }
+   },
+   {
+    "n": 50,
+    "corr": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 3398.5611083490357,
+       "p50": 4202.10097582209,
+       "p90": 5236.875368883291
+      },
+      "value": {
+       "p10": 277010.944209668,
+       "p50": 345311.8329448777,
+       "p90": 433267.6563550798
+      },
+      "roi": {
+       "p10": 23.34345496531637,
+       "p50": 29.099107417353334,
+       "p90": 36.51106295785112
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 9033.213561737492,
+       "p50": 11740.38606170374,
+       "p90": 15848.87793534119
+      },
+      "value": {
+       "p10": 830337.2883650616,
+       "p50": 1087518.6758618555,
+       "p90": 1477825.4038574132
+      },
+      "roi": {
+       "p10": 29.848921143326685,
+       "p50": 39.0940641261721,
+       "p90": 53.124789843173964
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 5517.33031274508,
+       "p50": 6922.712778795238,
+       "p90": 8853.608795409067
+      },
+      "value": {
+       "p10": 485278.47814705723,
+       "p50": 611762.9000915714,
+       "p90": 785543.5415868161
+      },
+      "roi": {
+       "p10": 43.016374794198974,
+       "p50": 54.228290312826275,
+       "p90": 69.63266850631057
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 4438.23431918988,
+       "p50": 5464.506733344575,
+       "p90": 6882.932499209282
+      },
+      "value": {
+       "p10": 291510.6523432916,
+       "p50": 363349.72133412026,
+       "p90": 462639.52494464966
+      },
+      "roi": {
+       "p10": 15.2099788603781,
+       "p50": 18.958283465772027,
+       "p90": 24.13886881257711
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 4019.4892970816995,
+       "p50": 4916.969950216649,
+       "p90": 6204.226040640001
+      },
+      "value": {
+       "p10": 168067.98625992157,
+       "p50": 211147.05761039915,
+       "p90": 272935.34995072003
+      },
+      "roi": {
+       "p10": 6.7585397108644445,
+       "p50": 8.490883989560636,
+       "p90": 10.975584596389668
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 28671.00991864879,
+       "p50": 33752.12342410887,
+       "p90": 40110.56732397701
+      },
+      "value": {
+       "p10": 2221469.809451829,
+       "p50": 2657188.786511249,
+       "p90": 3198666.469514794
+      },
+      "roi": {
+       "p10": 23.384077342208798,
+       "p50": 27.970629099821828,
+       "p90": 33.67043918257033
+      }
+     }
+    },
+    "naive": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 4202.4653523967145,
+       "p50": 4282.4961848663015,
+       "p90": 4362.527017335889
+      },
+      "value": {
+       "p10": 345342.8049537207,
+       "p50": 352145.42571363563,
+       "p90": 358948.04647355055
+      },
+      "roi": {
+       "p10": 29.101717399770006,
+       "p50": 29.67496793255404,
+       "p90": 30.24821846533807
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 11819.558920820555,
+       "p50": 12135.055769130606,
+       "p90": 12450.552617440657
+      },
+      "value": {
+       "p10": 1095040.0974779527,
+       "p50": 1125012.2980674074,
+       "p90": 1154984.4986568624
+      },
+      "roi": {
+       "p10": 39.36444379459173,
+       "p50": 40.44188288401062,
+       "p90": 41.51932197342952
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 6920.949943617645,
+       "p50": 7047.85226642762,
+       "p90": 7174.754589237595
+      },
+      "value": {
+       "p10": 611604.244925588,
+       "p50": 623025.4539784858,
+       "p90": 634446.6630313835
+      },
+      "roi": {
+       "p10": 54.21422669700503,
+       "p50": 55.22663303964417,
+       "p90": 56.2390393822833
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 5450.037081868152,
+       "p50": 5555.194105623789,
+       "p90": 5660.351129379426
+      },
+      "value": {
+       "p10": 362336.84573077067,
+       "p50": 369697.8373936652,
+       "p90": 377058.8290565598
+      },
+      "roi": {
+       "p10": 18.905435254595865,
+       "p50": 19.289505362099852,
+       "p90": 19.673575469603843
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 4926.173829710646,
+       "p50": 5025.229135473226,
+       "p90": 5124.284441235806
+      },
+      "value": {
+       "p10": 211588.843826111,
+       "p50": 216343.49850271485,
+       "p90": 221098.1531793187
+      },
+      "roi": {
+       "p10": 8.508649595902725,
+       "p50": 8.699849140553528,
+       "p90": 8.89104868520433
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 33667.78335269457,
+       "p50": 34045.82746152154,
+       "p90": 34423.871570348514
+      },
+      "value": {
+       "p10": 2652285.694982262,
+       "p50": 2686224.513655909,
+       "p90": 2720163.332329556
+      },
+      "roi": {
+       "p10": 27.919017202580672,
+       "p50": 28.276270745883878,
+       "p90": 28.633524289187083
+      }
+     }
+    }
+   },
+   {
+    "n": 100,
+    "corr": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 3141.6032963704515,
+       "p50": 3643.110703073203,
+       "p90": 4264.831014176538
+      },
+      "value": {
+       "p10": 255169.53019148836,
+       "p50": 297797.65976122225,
+       "p90": 350643.88620500575
+      },
+      "roi": {
+       "p10": 21.50289929352926,
+       "p50": 25.09513217698378,
+       "p90": 29.54843459287553
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 8861.826380869472,
+       "p50": 11021.894407387197,
+       "p90": 13891.99601443204
+      },
+      "value": {
+       "p10": 814055.5061825999,
+       "p50": 1019261.9687017838,
+       "p90": 1291921.6213710438
+      },
+      "roi": {
+       "p10": 29.263624494305844,
+       "p50": 36.640375609381834,
+       "p90": 46.44193045406009
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 5597.297190611516,
+       "p50": 6671.5407919872105,
+       "p90": 7966.274423277151
+      },
+      "value": {
+       "p10": 492475.4971550364,
+       "p50": 589157.421278849,
+       "p90": 705683.4480949435
+      },
+      "roi": {
+       "p10": 43.654337697953366,
+       "p50": 52.224480556573866,
+       "p90": 62.55365744885926
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 3776.1762855520246,
+       "p50": 4486.66059139979,
+       "p90": 5610.950238696846
+      },
+      "value": {
+       "p10": 245166.5899886417,
+       "p50": 294900.4913979853,
+       "p90": 373600.7667087792
+      },
+      "roi": {
+       "p10": 12.791912134335556,
+       "p50": 15.38684848743124,
+       "p90": 19.493146196145688
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 4073.184055009842,
+       "p50": 4872.851632284948,
+       "p90": 5877.0276350152435
+      },
+      "value": {
+       "p10": 170645.3346404724,
+       "p50": 209029.37834967748,
+       "p90": 257229.8264807317
+      },
+      "roi": {
+       "p10": 6.86218295528189,
+       "p50": 8.405725479025936,
+       "p90": 10.344016345862338
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 27715.35923846809,
+       "p50": 30972.93295434932,
+       "p90": 34951.829056915376
+      },
+      "value": {
+       "p10": 2150766.5194338546,
+       "p50": 2432322.007682978,
+       "p90": 2780884.2007206194
+      },
+      "roi": {
+       "p10": 22.639826308458797,
+       "p50": 25.60359168817625,
+       "p90": 29.27269637097787
+      }
+     }
+    },
+    "naive": {
+     "Data & analytics": {
+      "hours": {
+       "p10": 3619.573332895052,
+       "p50": 3671.90243247765,
+       "p90": 3724.2315320602484
+      },
+      "value": {
+       "p10": 295796.9832960794,
+       "p50": 300244.95676060027,
+       "p90": 304692.9302251211
+      },
+      "roi": {
+       "p10": 24.9265370296062,
+       "p50": 25.301363621935263,
+       "p90": 25.676190214264317
+      }
+     },
+     "Engineering": {
+      "hours": {
+       "p10": 11074.046356510527,
+       "p50": 11315.838793750176,
+       "p90": 11557.631230989824
+      },
+      "value": {
+       "p10": 1024216.4038685001,
+       "p50": 1047186.6854062667,
+       "p90": 1070156.9669440333
+      },
+      "roi": {
+       "p10": 36.81847738401395,
+       "p50": 37.644211855858316,
+       "p90": 38.46994632770269
+      }
+     },
+     "Finance & legal": {
+      "hours": {
+       "p10": 6656.260327342422,
+       "p50": 6754.635073797361,
+       "p90": 6853.0098202522995
+      },
+      "value": {
+       "p10": 587782.179460818,
+       "p50": 596635.9066417625,
+       "p90": 605489.633822707
+      },
+      "roi": {
+       "p10": 52.10257546467084,
+       "p50": 52.88739338652742,
+       "p90": 53.672211308384
+      }
+     },
+     "Marketing & sales": {
+      "hours": {
+       "p10": 4525.435569821116,
+       "p50": 4605.970110036902,
+       "p90": 4686.504650252688
+      },
+      "value": {
+       "p10": 297614.7398874781,
+       "p50": 303252.1577025831,
+       "p90": 308889.5755176882
+      },
+      "roi": {
+       "p10": 15.528468225218326,
+       "p50": 15.822608439668842,
+       "p90": 16.116748654119363
+      }
+     },
+     "Operations & support": {
+      "hours": {
+       "p10": 4867.672602711673,
+       "p50": 4950.194172708411,
+       "p90": 5032.71574270515
+      },
+      "value": {
+       "p10": 208780.7849301603,
+       "p50": 212741.82029000373,
+       "p90": 216702.8556498472
+      },
+      "roi": {
+       "p10": 8.395728759632464,
+       "p50": 8.555014387855785,
+       "p90": 8.714300016079108
+      }
+     },
+     "Total": {
+      "hours": {
+       "p10": 31008.41107756294,
+       "p50": 31298.5405827705,
+       "p90": 31588.67008797806
+      },
+      "value": {
+       "p10": 2434113.9437229424,
+       "p50": 2460061.5268012164,
+       "p90": 2486009.1098794905
+      },
+      "roi": {
+       "p10": 25.622454321722987,
+       "p50": 25.89558893150437,
+       "p90": 26.16872354128575
+      }
+     }
+    }
+   }
+  ],
+  "aei": [
+   {
+    "task": "modify existing software to correct errors, allow it to adapt to new hardware, or to improve its performance.",
+    "team": "Engineering",
+    "n": 359,
+    "labels": 1,
+    "aei": {
+     "mean": 140.31,
+     "lo": 138.894,
+     "hi": 141.612
+    },
+    "cal": {
+     "p10": 74.8622179044625,
+     "p50": 113.34177807156686,
+     "p90": 175.67517312058794
+    },
+    "raw_mean": 76.84958217270194,
+    "true_mean": 140.26738276746516,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "modify existing software to correct errors, to adapt it to new hardware, or to upgrade interfaces and improve performance.",
+    "team": "Engineering",
+    "n": 349,
+    "labels": 0,
+    "aei": {
+     "mean": 144.56400000000002,
+     "lo": 142.938,
+     "hi": 146.48399999999998
+    },
+    "cal": {
+     "p10": 39.79164603968078,
+     "p50": 66.77021476132751,
+     "p90": 109.18609337520351
+    },
+    "raw_mean": 55.03151862464183,
+    "true_mean": 147.7099393495856,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies.",
+    "team": "Engineering",
+    "n": 371,
+    "labels": 4,
+    "aei": {
+     "mean": 370.422,
+     "lo": 361.704,
+     "hi": 380.214
+    },
+    "cal": {
+     "p10": 223.65984562100041,
+     "p50": 309.2353039865304,
+     "p90": 430.397483725854
+    },
+    "raw_mean": 175.09164420485175,
+    "true_mean": 244.3550254888912,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "review software documentation to ensure technical accuracy, compliance, or completeness, or to mitigate risks.",
+    "team": "Engineering",
+    "n": 838,
+    "labels": 1,
+    "aei": {
+     "mean": 85.884,
+     "lo": 82.35600000000001,
+     "hi": 90.132
+    },
+    "cal": {
+     "p10": 62.909724177813864,
+     "p50": 94.38605536131394,
+     "p90": 140.19266088546078
+    },
+    "raw_mean": 56.95465393794749,
+    "true_mean": 61.30694567570656,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "test programs or databases, correct errors, and make necessary modifications.",
+    "team": "Engineering",
+    "n": 365,
+    "labels": 0,
+    "aei": {
+     "mean": 86.19000000000001,
+     "lo": 83.526,
+     "hi": 89.532
+    },
+    "cal": {
+     "p10": 37.06376428143077,
+     "p50": 64.08498017292831,
+     "p90": 104.07287315972603
+    },
+    "raw_mean": 51.635616438356166,
+    "true_mean": 81.08830872654579,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "analyze user needs and software requirements to determine feasibility of design within time and cost constraints.",
+    "team": "Engineering",
+    "n": 93,
+    "labels": 0,
+    "aei": {
+     "mean": 93.408,
+     "lo": 87.228,
+     "hi": 99.39
+    },
+    "cal": {
+     "p10": 140.17150474622605,
+     "p50": 252.00807230241844,
+     "p90": 427.970585431133
+    },
+    "raw_mean": 129.38709677419354,
+    "true_mean": 105.69574643748922,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "design, build, or maintain web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+    "team": "Engineering",
+    "n": 579,
+    "labels": 2,
+    "aei": {
+     "mean": 389.82,
+     "lo": 378.438,
+     "hi": 402.588
+    },
+    "cal": {
+     "p10": 384.3193834301553,
+     "p50": 641.2271014660706,
+     "p90": 1031.071348921208
+    },
+    "raw_mean": 186.55785837651123,
+    "true_mean": 491.9804726324757,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "perform security analyses of developed or packaged software components.",
+    "team": "Engineering",
+    "n": 318,
+    "labels": 3,
+    "aei": {
+     "mean": 65.586,
+     "lo": 63.330000000000005,
+     "hi": 67.81800000000001
+    },
+    "cal": {
+     "p10": 50.556610180193616,
+     "p50": 71.11086115583049,
+     "p90": 99.45980309699188
+    },
+    "raw_mean": 50.430817610062896,
+    "true_mean": 75.17331209609576,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "develop or apply data mining and machine learning algorithms.",
+    "team": "Data & analytics",
+    "n": 334,
+    "labels": 2,
+    "aei": {
+     "mean": 82.548,
+     "lo": 77.22,
+     "hi": 89.31
+    },
+    "cal": {
+     "p10": 64.74128669962994,
+     "p50": 92.63081191412951,
+     "p90": 138.88087986641042
+    },
+    "raw_mean": 45.73952095808383,
+    "true_mean": 115.59847798611152,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "review, classify, and record survey data in preparation for computer analysis.",
+    "team": "Data & analytics",
+    "n": 466,
+    "labels": 1,
+    "aei": {
+     "mean": 18.054,
+     "lo": 17.244,
+     "hi": 18.93
+    },
+    "cal": {
+     "p10": 15.610775135617198,
+     "p50": 24.265450356082944,
+     "p90": 38.248550484349614
+    },
+    "raw_mean": 34.14377682403433,
+    "true_mean": 19.372920631582815,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "use computers for various applications, such as database management or word processing.",
+    "team": "Data & analytics",
+    "n": 524,
+    "labels": 2,
+    "aei": {
+     "mean": 35.784000000000006,
+     "lo": 31.68,
+     "hi": 40.668
+    },
+    "cal": {
+     "p10": 54.65366707110085,
+     "p50": 81.34182159664735,
+     "p90": 120.40331265780938
+    },
+    "raw_mean": 75.79961832061069,
+    "true_mean": 54.32014951778358,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "store, retrieve, and manipulate data for analysis of system capabilities and requirements.",
+    "team": "Data & analytics",
+    "n": 1329,
+    "labels": 2,
+    "aei": {
+     "mean": 38.844,
+     "lo": 34.745999999999995,
+     "hi": 43.854
+    },
+    "cal": {
+     "p10": 17.681119923855942,
+     "p50": 25.793044168801188,
+     "p90": 39.33699849398142
+    },
+    "raw_mean": 33.606471030850265,
+    "true_mean": 29.23285988475522,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "conduct logical analyses of business, scientific, engineering, and other technical problems, formulating mathematical models of problems for solution by computers.",
+    "team": "Data & analytics",
+    "n": 801,
+    "labels": 1,
+    "aei": {
+     "mean": 105.642,
+     "lo": 98.718,
+     "hi": 113.826
+    },
+    "cal": {
+     "p10": 80.13476624664081,
+     "p50": 124.98347434360844,
+     "p90": 185.3735961377824
+    },
+    "raw_mean": 76.09113607990012,
+    "true_mean": 87.66574122527102,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "prepare appropriate formatting to data sets as requested.",
+    "team": "Data & analytics",
+    "n": 464,
+    "labels": 2,
+    "aei": {
+     "mean": 24.852,
+     "lo": 23.43,
+     "hi": 26.31
+    },
+    "cal": {
+     "p10": 21.433092754173682,
+     "p50": 30.978740673311528,
+     "p90": 44.63418024636984
+    },
+    "raw_mean": 34.105603448275865,
+    "true_mean": 27.177251510326183,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "prepare data for processing by organizing information, checking for any inaccuracies, and adjusting and weighting the raw data.",
+    "team": "Data & analytics",
+    "n": 198,
+    "labels": 2,
+    "aei": {
+     "mean": 30.857999999999997,
+     "lo": 28.866000000000003,
+     "hi": 33.108
+    },
+    "cal": {
+     "p10": 31.591489745622116,
+     "p50": 46.57227421837261,
+     "p90": 67.15457482711841
+    },
+    "raw_mean": 34.06565656565657,
+    "true_mean": 52.48404681058048,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "analyze and report computer network security breaches or attempted breaches.",
+    "team": "Data & analytics",
+    "n": 151,
+    "labels": 0,
+    "aei": {
+     "mean": 65.13,
+     "lo": 59.346,
+     "hi": 72.756
+    },
+    "cal": {
+     "p10": 20.07088927477105,
+     "p50": 33.1575511934128,
+     "p90": 56.565773824406456
+    },
+    "raw_mean": 34.728476821192054,
+    "true_mean": 40.592758220392355,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "contact new or existing customers to discuss how specific products or services can meet their needs.",
+    "team": "Marketing & sales",
+    "n": 531,
+    "labels": 2,
+    "aei": {
+     "mean": 38.826,
+     "lo": 37.038,
+     "hi": 40.908
+    },
+    "cal": {
+     "p10": 29.107329079729688,
+     "p50": 42.116246563093895,
+     "p90": 60.83402510716904
+    },
+    "raw_mean": 43.058380414312616,
+    "true_mean": 22.651842652706485,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken.",
+    "team": "Marketing & sales",
+    "n": 1540,
+    "labels": 4,
+    "aei": {
+     "mean": 24.54,
+     "lo": 23.022,
+     "hi": 26.052
+    },
+    "cal": {
+     "p10": 48.32397273848276,
+     "p50": 65.65942805157962,
+     "p90": 90.49256524688526
+    },
+    "raw_mean": 50.602597402597404,
+    "true_mean": 50.49201109453475,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "write advertising copy for use by publication, broadcast, or internet media to promote the sale of goods and services.",
+    "team": "Marketing & sales",
+    "n": 433,
+    "labels": 0,
+    "aei": {
+     "mean": 81.21,
+     "lo": 77.556,
+     "hi": 84.864
+    },
+    "cal": {
+     "p10": 106.87727983682933,
+     "p50": 194.4504123478527,
+     "p90": 333.5174584555206
+    },
+    "raw_mean": 109.17090069284065,
+    "true_mean": 133.15169396253577,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "contact prospective customers to present information and explain available services.",
+    "team": "Marketing & sales",
+    "n": 373,
+    "labels": 0,
+    "aei": {
+     "mean": 42.99,
+     "lo": 41.496,
+     "hi": 44.652
+    },
+    "cal": {
+     "p10": 45.6572905916549,
+     "p50": 76.73319912674381,
+     "p90": 132.07156897825882
+    },
+    "raw_mean": 58.63538873994638,
+    "true_mean": 45.6839192430202,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "answer customers' questions, and provide information on procedures or policies.",
+    "team": "Marketing & sales",
+    "n": 707,
+    "labels": 1,
+    "aei": {
+     "mean": 26.712,
+     "lo": 23.094,
+     "hi": 31.65
+    },
+    "cal": {
+     "p10": 15.8494932219116,
+     "p50": 25.150043288749956,
+     "p90": 41.0903455525574
+    },
+    "raw_mean": 30.953323903818955,
+    "true_mean": 24.083353082015737,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints.",
+    "team": "Marketing & sales",
+    "n": 97,
+    "labels": 1,
+    "aei": {
+     "mean": 26.028000000000002,
+     "lo": 22.362,
+     "hi": 30.912
+    },
+    "cal": {
+     "p10": 20.55125131727252,
+     "p50": 32.576053914284465,
+     "p90": 49.51875778664752
+    },
+    "raw_mean": 35.845360824742265,
+    "true_mean": 28.1935131622439,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand.",
+    "team": "Marketing & sales",
+    "n": 304,
+    "labels": 1,
+    "aei": {
+     "mean": 92.238,
+     "lo": 81.696,
+     "hi": 104.508
+    },
+    "cal": {
+     "p10": 57.93855796538627,
+     "p50": 83.43068856236772,
+     "p90": 127.60713950848908
+    },
+    "raw_mean": 70.32565789473684,
+    "true_mean": 65.36560387003327,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "respond to customer inquiries or complaints.",
+    "team": "Marketing & sales",
+    "n": 678,
+    "labels": 1,
+    "aei": {
+     "mean": 21.395999999999997,
+     "lo": 19.716,
+     "hi": 23.208
+    },
+    "cal": {
+     "p10": 33.37347603401524,
+     "p50": 51.70272304819477,
+     "p90": 81.49329379821128
+    },
+    "raw_mean": 63.02064896755162,
+    "true_mean": 32.552533744680254,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "read written materials, such as legal documents, scientific works, or news reports, and rewrite material into specified languages.",
+    "team": "Finance & legal",
+    "n": 994,
+    "labels": 2,
+    "aei": {
+     "mean": 45.132,
+     "lo": 40.68,
+     "hi": 50.328
+    },
+    "cal": {
+     "p10": 20.018443732318296,
+     "p50": 28.437699874348898,
+     "p90": 41.21488728168533
+    },
+    "raw_mean": 29.2102615694165,
+    "true_mean": 38.83763065563934,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "classify, record, and summarize numerical and financial data to compile and keep financial records, using journals and ledgers or computers.",
+    "team": "Finance & legal",
+    "n": 326,
+    "labels": 0,
+    "aei": {
+     "mean": 61.29600000000001,
+     "lo": 46.926,
+     "hi": 80.472
+    },
+    "cal": {
+     "p10": 30.0392978022879,
+     "p50": 48.999499884647406,
+     "p90": 79.17356839192878
+    },
+    "raw_mean": 44.214723926380366,
+    "true_mean": 59.21139291266155,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "develop or analyze information to assess the current or future financial status of firms.",
+    "team": "Finance & legal",
+    "n": 605,
+    "labels": 3,
+    "aei": {
+     "mean": 136.374,
+     "lo": 122.05199999999999,
+     "hi": 151.66199999999998
+    },
+    "cal": {
+     "p10": 106.7380653745998,
+     "p50": 149.11239263895732,
+     "p90": 208.5135864993847
+    },
+    "raw_mean": 88.37190082644628,
+    "true_mean": 127.59360804443925,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "inform investment decisions by analyzing financial information to forecast business, industry, or economic conditions.",
+    "team": "Finance & legal",
+    "n": 532,
+    "labels": 0,
+    "aei": {
+     "mean": 99.354,
+     "lo": 86.172,
+     "hi": 112.95
+    },
+    "cal": {
+     "p10": 40.890905655167884,
+     "p50": 68.12416571354773,
+     "p90": 114.77160624831838
+    },
+    "raw_mean": 56.484962406015036,
+    "true_mean": 55.47294010649947,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "analyze target companies or investment opportunities to inform investment decisions.",
+    "team": "Finance & legal",
+    "n": 908,
+    "labels": 2,
+    "aei": {
+     "mean": 169.686,
+     "lo": 153.504,
+     "hi": 188.76
+    },
+    "cal": {
+     "p10": 90.48450964480001,
+     "p50": 134.69341403212601,
+     "p90": 196.01731729509697
+    },
+    "raw_mean": 98.0715859030837,
+    "true_mean": 148.18439905347145,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "monitor operations to ensure that staff members comply with administrative policies and procedures, safety rules, union contracts, environmental policies, or government regulations.",
+    "team": "Finance & legal",
+    "n": 136,
+    "labels": 0,
+    "aei": {
+     "mean": 10.026,
+     "lo": 8.934000000000001,
+     "hi": 11.31
+    },
+    "cal": {
+     "p10": 3.8137098809601353,
+     "p50": 7.0019865154711685,
+     "p90": 13.545273247244955
+    },
+    "raw_mean": 12.132352941176471,
+    "true_mean": 5.158287997549994,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",
+    "team": "Finance & legal",
+    "n": 733,
+    "labels": 0,
+    "aei": {
+     "mean": 84.324,
+     "lo": 73.76400000000001,
+     "hi": 94.926
+    },
+    "cal": {
+     "p10": 83.9845968499854,
+     "p50": 140.89541875906136,
+     "p90": 239.0340567758178
+    },
+    "raw_mean": 88.64802182810368,
+    "true_mean": 135.9838287971215,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "interview prospective clients to obtain data about their financial resources and needs, the physical condition of the person or property to be insured, and to discuss any existing coverage.",
+    "team": "Finance & legal",
+    "n": 91,
+    "labels": 0,
+    "aei": {
+     "mean": 53.436,
+     "lo": 47.646,
+     "hi": 59.412
+    },
+    "cal": {
+     "p10": 14.073687760116997,
+     "p50": 25.727700121779186,
+     "p90": 44.93158481694539
+    },
+    "raw_mean": 28.076923076923077,
+    "true_mean": 74.16509420773511,
+    "flag": true,
+    "truth_outside": true
+   },
+   {
+    "task": "prepare, rewrite and edit copy to improve readability, or supervise others who do this work.",
+    "team": "Operations & support",
+    "n": 30,
+    "labels": 0,
+    "aei": {
+     "mean": 80.934,
+     "lo": 78.048,
+     "hi": 83.688
+    },
+    "cal": {
+     "p10": 69.13670682456274,
+     "p50": 115.94769833606384,
+     "p90": 199.41859953964303
+    },
+    "raw_mean": 78.06666666666666,
+    "true_mean": 110.59309206949415,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "reformat documents, moving paragraphs or columns.",
+    "team": "Operations & support",
+    "n": 226,
+    "labels": 1,
+    "aei": {
+     "mean": 30.42,
+     "lo": 28.080000000000002,
+     "hi": 32.736
+    },
+    "cal": {
+     "p10": 17.66949862384905,
+     "p50": 27.274721629293694,
+     "p90": 42.051933429744196
+    },
+    "raw_mean": 26.154867256637168,
+    "true_mean": 25.38986800903062,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "gather records pertinent to specific problems, review them for completeness and accuracy, and attach records to correspondence as necessary.",
+    "team": "Operations & support",
+    "n": 166,
+    "labels": 0,
+    "aei": {
+     "mean": 20.334,
+     "lo": 17.766,
+     "hi": 23.148
+    },
+    "cal": {
+     "p10": 9.799194148119092,
+     "p50": 17.41399053498191,
+     "p90": 32.27820603636671
+    },
+    "raw_mean": 22.53012048192771,
+    "true_mean": 20.57870075435663,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "develop teaching or training materials, such as handouts, study materials, or quizzes.",
+    "team": "Operations & support",
+    "n": 997,
+    "labels": 3,
+    "aei": {
+     "mean": 135.19799999999998,
+     "lo": 121.61399999999999,
+     "hi": 153.51600000000002
+    },
+    "cal": {
+     "p10": 103.63906059874834,
+     "p50": 144.95544546407677,
+     "p90": 202.19574087059155
+    },
+    "raw_mean": 92.55867602808425,
+    "true_mean": 192.23853674699114,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "develop or implement procedures for ongoing web site revision.",
+    "team": "Operations & support",
+    "n": 807,
+    "labels": 2,
+    "aei": {
+     "mean": 116.73,
+     "lo": 102.924,
+     "hi": 131.418
+    },
+    "cal": {
+     "p10": 80.76811078270012,
+     "p50": 118.38563148215222,
+     "p90": 172.20677584248511
+    },
+    "raw_mean": 72.3271375464684,
+    "true_mean": 138.26074941068254,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "interview job applicants to obtain information on work history, training, education, or job skills.",
+    "team": "Operations & support",
+    "n": 123,
+    "labels": 0,
+    "aei": {
+     "mean": 42.599999999999994,
+     "lo": 31.775999999999996,
+     "hi": 59.634
+    },
+    "cal": {
+     "p10": 55.42538084697296,
+     "p50": 97.93586135933981,
+     "p90": 165.16054504370678
+    },
+    "raw_mean": 69.83739837398375,
+    "true_mean": 62.50657140920714,
+    "flag": false,
+    "truth_outside": true
+   },
+   {
+    "task": "maintain customer records, using automated systems.",
+    "team": "Operations & support",
+    "n": 969,
+    "labels": 4,
+    "aei": {
+     "mean": 20.088,
+     "lo": 15.258000000000001,
+     "hi": 26.022
+    },
+    "cal": {
+     "p10": 15.851147610895321,
+     "p50": 21.755129171040146,
+     "p90": 29.78228283267408
+    },
+    "raw_mean": 29.97110423116615,
+    "true_mean": 19.549949893145534,
+    "flag": false,
+    "truth_outside": false
+   },
+   {
+    "task": "develop or implement policies or practices to ensure the privacy, confidentiality, or security of patient information.",
+    "team": "Operations & support",
+    "n": 152,
+    "labels": 0,
+    "aei": {
+     "mean": 46.104,
+     "lo": 38.897999999999996,
+     "hi": 54.282
+    },
+    "cal": {
+     "p10": 14.349359330777704,
+     "p50": 25.410919858547793,
+     "p90": 43.674920524078594
+    },
+    "raw_mean": 28.19736842105263,
+    "true_mean": 34.14749602555239,
+    "flag": false,
+    "truth_outside": true
+   }
+  ],
+  "next": [
+   {
+    "task": "design, build, or maintain web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+    "team": "Engineering",
+    "picks": 6,
+    "share": 0.37468264158421716,
+    "raw_lo": 146,
+    "raw_hi": 181,
+    "labels_so_far": 2,
+    "volume": 579
+   },
+   {
+    "task": "generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",
+    "team": "Finance & legal",
+    "picks": 2,
+    "share": 0.11709036821138731,
+    "raw_lo": 269,
+    "raw_hi": 387,
+    "labels_so_far": 0,
+    "volume": 733
+   },
+   {
+    "task": "write advertising copy for use by publication, broadcast, or internet media to promote the sale of goods and services.",
+    "team": "Marketing & sales",
+    "picks": 1,
+    "share": 0.04792444446131202,
+    "raw_lo": 318,
+    "raw_hi": 332,
+    "labels_so_far": 0,
+    "volume": 433
+   },
+   {
+    "task": "analyze target companies or investment opportunities to inform investment decisions.",
+    "team": "Finance & legal",
+    "picks": 1,
+    "share": 0.029432838954931158,
+    "raw_lo": 328,
+    "raw_hi": 370,
+    "labels_so_far": 2,
+    "volume": 908
+   }
+  ],
+  "next_total_share": 0.5691302932118476,
+  "fit50": {
+   "b": 1.0581775335224568,
+   "c": 1.5083130165452305,
+   "sigma": 0.5336009517072848,
+   "tau": 0.38439471840347167
+  },
+  "sd_before": 3.828379290464335
+ },
+ "seconds": 395.7
+}

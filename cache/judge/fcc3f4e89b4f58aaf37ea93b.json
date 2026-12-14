@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "answer": {
+  "estimates": [
+   {
+    "id": "django__django-16661",
+    "minutes": 90
+   },
+   {
+    "id": "django__django-14559",
+    "minutes": 15
+   },
+   {
+    "id": "sphinx-doc__sphinx-7985",
+    "minutes": 45
+   },
+   {
+    "id": "django__django-16136",
+    "minutes": 25
+   },
+   {
+    "id": "matplotlib__matplotlib-24637",
+    "minutes": 20
+   }
+  ]
+ }
+}

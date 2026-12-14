@@ -1,0 +1,56 @@
+{
+ "swebench_bucket_acc": {
+  "flat_15min": 0.522,
+  "raw_judge": 0.608,
+  "calibrated_50": 0.662,
+  "calibrated_50_ci": [
+   0.6268333333333334,
+   0.697
+  ]
+ },
+ "swebench_log_mae": {
+  "flat_15min": 0.8262314392274549,
+  "raw_judge": 0.5898205827847508,
+  "calibrated_50": 0.5741586508849464,
+  "calibrated_50_ci": [
+   0.5430755476998141,
+   0.6068892486433216
+  ]
+ },
+ "swebench_calibration_slope": {
+  "raw": 0.8016458285824755,
+  "calibrated_50": 0.933989911880627
+ },
+ "swebench_cov80_50": {
+  "inside": 0.11383333333333333,
+  "overlap": 0.9776666666666667,
+  "expected": 0.814089626019605,
+  "expected_ci": [
+   0.7978690826597282,
+   0.8287253425011228
+  ],
+  "median_width_x": 5.641952179882544
+ },
+ "roi_coverage_80": 0.825,
+ "roi_coverage_80_ci": [
+  0.7663556880107202,
+  0.8713948496544538
+ ],
+ "roi_naive_coverage_80": 0.045,
+ "labels_to_halve": {
+  "active": {
+   "median": 20.0,
+   "mean": 29.833333333333332
+  },
+  "random": {
+   "median": 35.0,
+   "mean": 48.5
+  }
+ },
+ "labelling_saving": 0.38487972508591073,
+ "labelling_saving_ci": [
+  0.3099119588010362,
+  0.4556998088643658
+ ],
+ "seconds": 395.7
+}

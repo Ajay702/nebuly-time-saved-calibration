@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "answer": {
+  "estimates": [
+   {
+    "id": "django__django-16032",
+    "minutes": 60
+   },
+   {
+    "id": "django__django-16256",
+    "minutes": 45
+   },
+   {
+    "id": "django__django-11292",
+    "minutes": 30
+   },
+   {
+    "id": "astropy__astropy-7671",
+    "minutes": 20
+   },
+   {
+    "id": "django__django-13346",
+    "minutes": 75
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "answer": {
+  "estimates": [
+   {
+    "id": "django__django-13794",
+    "minutes": 20
+   },
+   {
+    "id": "django__django-14376",
+    "minutes": 15
+   },
+   {
+    "id": "django__django-15278",
+    "minutes": 25
+   },
+   {
+    "id": "django__django-16560",
+    "minutes": 60
+   },
+   {
+    "id": "sympy__sympy-18199",
+    "minutes": 120
+   }
+  ]
+ }
+}

@@ -1,0 +1,402 @@
+[
+ {
+  "task": "modify existing software to correct errors, allow it to adapt to new hardware, or to improve its performance.",
+  "team": "Engineering",
+  "count": 96771.0,
+  "mean": 2.3385,
+  "lo": 2.3149,
+  "hi": 2.3602,
+  "median": 1.5,
+  "with_ai": 7.7487
+ },
+ {
+  "task": "modify existing software to correct errors, to adapt it to new hardware, or to upgrade interfaces and improve performance.",
+  "team": "Engineering",
+  "count": 44663.0,
+  "mean": 2.4094,
+  "lo": 2.3823,
+  "hi": 2.4414,
+  "median": 1.5,
+  "with_ai": 7.6327
+ },
+ {
+  "task": "write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies.",
+  "team": "Engineering",
+  "count": 33733.0,
+  "mean": 6.1737,
+  "lo": 6.0284,
+  "hi": 6.3369,
+  "median": 2.5,
+  "with_ai": 6.7773
+ },
+ {
+  "task": "review software documentation to ensure technical accuracy, compliance, or completeness, or to mitigate risks.",
+  "team": "Engineering",
+  "count": 23454.0,
+  "mean": 1.4314,
+  "lo": 1.3726,
+  "hi": 1.5022,
+  "median": 0.5,
+  "with_ai": 3.0513
+ },
+ {
+  "task": "test programs or databases, correct errors, and make necessary modifications.",
+  "team": "Engineering",
+  "count": 20728.0,
+  "mean": 1.4365,
+  "lo": 1.3921,
+  "hi": 1.4922,
+  "median": 0.75,
+  "with_ai": 4.0506
+ },
+ {
+  "task": "analyze user needs and software requirements to determine feasibility of design within time and cost constraints.",
+  "team": "Engineering",
+  "count": 14246.0,
+  "mean": 1.5568,
+  "lo": 1.4538,
+  "hi": 1.6565,
+  "median": 0.15,
+  "with_ai": 3.3001
+ },
+ {
+  "task": "design, build, or maintain web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+  "team": "Engineering",
+  "count": 12185.0,
+  "mean": 6.497,
+  "lo": 6.3073,
+  "hi": 6.7098,
+  "median": 3.0,
+  "with_ai": 6.75
+ },
+ {
+  "task": "perform security analyses of developed or packaged software components.",
+  "team": "Engineering",
+  "count": 10201.0,
+  "mean": 1.0931,
+  "lo": 1.0555,
+  "hi": 1.1303,
+  "median": 0.3,
+  "with_ai": 1.1204
+ },
+ {
+  "task": "develop or apply data mining and machine learning algorithms.",
+  "team": "Data & analytics",
+  "count": 17956.0,
+  "mean": 1.3758,
+  "lo": 1.287,
+  "hi": 1.4885,
+  "median": 0.25,
+  "with_ai": 2.9301
+ },
+ {
+  "task": "review, classify, and record survey data in preparation for computer analysis.",
+  "team": "Data & analytics",
+  "count": 9360.0,
+  "mean": 0.3009,
+  "lo": 0.2874,
+  "hi": 0.3155,
+  "median": 0.15,
+  "with_ai": 1.7582
+ },
+ {
+  "task": "use computers for various applications, such as database management or word processing.",
+  "team": "Data & analytics",
+  "count": 5838.0,
+  "mean": 0.5964,
+  "lo": 0.528,
+  "hi": 0.6778,
+  "median": 0.08,
+  "with_ai": 1.6851
+ },
+ {
+  "task": "store, retrieve, and manipulate data for analysis of system capabilities and requirements.",
+  "team": "Data & analytics",
+  "count": 4863.0,
+  "mean": 0.6474,
+  "lo": 0.5791,
+  "hi": 0.7309,
+  "median": 0.25,
+  "with_ai": 2.271
+ },
+ {
+  "task": "conduct logical analyses of business, scientific, engineering, and other technical problems, formulating mathematical models of problems for solution by computers.",
+  "team": "Data & analytics",
+  "count": 4436.0,
+  "mean": 1.7607,
+  "lo": 1.6453,
+  "hi": 1.8971,
+  "median": 0.4,
+  "with_ai": 3.6559
+ },
+ {
+  "task": "prepare appropriate formatting to data sets as requested.",
+  "team": "Data & analytics",
+  "count": 3973.0,
+  "mean": 0.4142,
+  "lo": 0.3905,
+  "hi": 0.4385,
+  "median": 0.15,
+  "with_ai": 2.0418
+ },
+ {
+  "task": "prepare data for processing by organizing information, checking for any inaccuracies, and adjusting and weighting the raw data.",
+  "team": "Data & analytics",
+  "count": 2842.0,
+  "mean": 0.5143,
+  "lo": 0.4811,
+  "hi": 0.5518,
+  "median": 0.25,
+  "with_ai": 1.9539
+ },
+ {
+  "task": "analyze and report computer network security breaches or attempted breaches.",
+  "team": "Data & analytics",
+  "count": 2341.0,
+  "mean": 1.0855,
+  "lo": 0.9891,
+  "hi": 1.2126,
+  "median": 0.5,
+  "with_ai": 1.6468
+ },
+ {
+  "task": "contact new or existing customers to discuss how specific products or services can meet their needs.",
+  "team": "Marketing & sales",
+  "count": 4535.0,
+  "mean": 0.6471,
+  "lo": 0.6173,
+  "hi": 0.6818,
+  "median": 0.5,
+  "with_ai": 2.6801
+ },
+ {
+  "task": "keep records of customer interactions or transactions, recording details of inquiries, complaints, or comments, as well as actions taken.",
+  "team": "Marketing & sales",
+  "count": 4029.0,
+  "mean": 0.409,
+  "lo": 0.3837,
+  "hi": 0.4342,
+  "median": 0.25,
+  "with_ai": 2.6662
+ },
+ {
+  "task": "write advertising copy for use by publication, broadcast, or internet media to promote the sale of goods and services.",
+  "team": "Marketing & sales",
+  "count": 3067.0,
+  "mean": 1.3535,
+  "lo": 1.2926,
+  "hi": 1.4144,
+  "median": 1.0,
+  "with_ai": 5.7135
+ },
+ {
+  "task": "contact prospective customers to present information and explain available services.",
+  "team": "Marketing & sales",
+  "count": 2727.0,
+  "mean": 0.7165,
+  "lo": 0.6916,
+  "hi": 0.7442,
+  "median": 0.5,
+  "with_ai": 2.5692
+ },
+ {
+  "task": "answer customers' questions, and provide information on procedures or policies.",
+  "team": "Marketing & sales",
+  "count": 2241.0,
+  "mean": 0.4452,
+  "lo": 0.3849,
+  "hi": 0.5275,
+  "median": 0.25,
+  "with_ai": 2.5581
+ },
+ {
+  "task": "confer with customers by telephone or in person to provide information about products or services, take or enter orders, cancel accounts, or obtain details of complaints.",
+  "team": "Marketing & sales",
+  "count": 2161.0,
+  "mean": 0.4338,
+  "lo": 0.3727,
+  "hi": 0.5152,
+  "median": 0.25,
+  "with_ai": 3.5642
+ },
+ {
+  "task": "collect and analyze data on customer demographics, preferences, needs, and buying habits to identify potential markets and factors affecting product demand.",
+  "team": "Marketing & sales",
+  "count": 2101.0,
+  "mean": 1.5373,
+  "lo": 1.3616,
+  "hi": 1.7418,
+  "median": 0.25,
+  "with_ai": 2.9737
+ },
+ {
+  "task": "respond to customer inquiries or complaints.",
+  "team": "Marketing & sales",
+  "count": 2008.0,
+  "mean": 0.3566,
+  "lo": 0.3286,
+  "hi": 0.3868,
+  "median": 0.2,
+  "with_ai": 2.5323
+ },
+ {
+  "task": "read written materials, such as legal documents, scientific works, or news reports, and rewrite material into specified languages.",
+  "team": "Finance & legal",
+  "count": 1612.0,
+  "mean": 0.7522,
+  "lo": 0.678,
+  "hi": 0.8388,
+  "median": 0.25,
+  "with_ai": 2.1786
+ },
+ {
+  "task": "classify, record, and summarize numerical and financial data to compile and keep financial records, using journals and ledgers or computers.",
+  "team": "Finance & legal",
+  "count": 816.0,
+  "mean": 1.0216,
+  "lo": 0.7821,
+  "hi": 1.3412,
+  "median": 0.25,
+  "with_ai": 1.9663
+ },
+ {
+  "task": "develop or analyze information to assess the current or future financial status of firms.",
+  "team": "Finance & legal",
+  "count": 711.0,
+  "mean": 2.2729,
+  "lo": 2.0342,
+  "hi": 2.5277,
+  "median": 1.25,
+  "with_ai": 3.8259
+ },
+ {
+  "task": "inform investment decisions by analyzing financial information to forecast business, industry, or economic conditions.",
+  "team": "Finance & legal",
+  "count": 699.0,
+  "mean": 1.6559,
+  "lo": 1.4362,
+  "hi": 1.8825,
+  "median": 0.75,
+  "with_ai": 2.7518
+ },
+ {
+  "task": "analyze target companies or investment opportunities to inform investment decisions.",
+  "team": "Finance & legal",
+  "count": 686.0,
+  "mean": 2.8281,
+  "lo": 2.5584,
+  "hi": 3.146,
+  "median": 1.75,
+  "with_ai": 3.4586
+ },
+ {
+  "task": "monitor operations to ensure that staff members comply with administrative policies and procedures, safety rules, union contracts, environmental policies, or government regulations.",
+  "team": "Finance & legal",
+  "count": 609.0,
+  "mean": 0.1671,
+  "lo": 0.1489,
+  "hi": 0.1885,
+  "median": 0.08,
+  "with_ai": 1.2774
+ },
+ {
+  "task": "generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",
+  "team": "Finance & legal",
+  "count": 553.0,
+  "mean": 1.4054,
+  "lo": 1.2294,
+  "hi": 1.5821,
+  "median": 0.75,
+  "with_ai": 3.0436
+ },
+ {
+  "task": "interview prospective clients to obtain data about their financial resources and needs, the physical condition of the person or property to be insured, and to discuss any existing coverage.",
+  "team": "Finance & legal",
+  "count": 534.0,
+  "mean": 0.8906,
+  "lo": 0.7941,
+  "hi": 0.9902,
+  "median": 0.4,
+  "with_ai": 2.0247
+ },
+ {
+  "task": "prepare, rewrite and edit copy to improve readability, or supervise others who do this work.",
+  "team": "Operations & support",
+  "count": 5300.0,
+  "mean": 1.3489,
+  "lo": 1.3008,
+  "hi": 1.3948,
+  "median": 0.75,
+  "with_ai": 5.188
+ },
+ {
+  "task": "reformat documents, moving paragraphs or columns.",
+  "team": "Operations & support",
+  "count": 2544.0,
+  "mean": 0.507,
+  "lo": 0.468,
+  "hi": 0.5456,
+  "median": 0.25,
+  "with_ai": 2.5872
+ },
+ {
+  "task": "gather records pertinent to specific problems, review them for completeness and accuracy, and attach records to correspondence as necessary.",
+  "team": "Operations & support",
+  "count": 1123.0,
+  "mean": 0.3389,
+  "lo": 0.2961,
+  "hi": 0.3858,
+  "median": 0.15,
+  "with_ai": 1.6939
+ },
+ {
+  "task": "develop teaching or training materials, such as handouts, study materials, or quizzes.",
+  "team": "Operations & support",
+  "count": 1072.0,
+  "mean": 2.2533,
+  "lo": 2.0269,
+  "hi": 2.5586,
+  "median": 1.5,
+  "with_ai": 4.8181
+ },
+ {
+  "task": "develop or implement procedures for ongoing web site revision.",
+  "team": "Operations & support",
+  "count": 1069.0,
+  "mean": 1.9455,
+  "lo": 1.7154,
+  "hi": 2.1903,
+  "median": 0.75,
+  "with_ai": 4.7672
+ },
+ {
+  "task": "interview job applicants to obtain information on work history, training, education, or job skills.",
+  "team": "Operations & support",
+  "count": 837.0,
+  "mean": 0.71,
+  "lo": 0.5296,
+  "hi": 0.9939,
+  "median": 0.3,
+  "with_ai": 3.9973
+ },
+ {
+  "task": "maintain customer records, using automated systems.",
+  "team": "Operations & support",
+  "count": 602.0,
+  "mean": 0.3348,
+  "lo": 0.2543,
+  "hi": 0.4337,
+  "median": 0.08,
+  "with_ai": 1.7263
+ },
+ {
+  "task": "develop or implement policies or practices to ensure the privacy, confidentiality, or security of patient information.",
+  "team": "Operations & support",
+  "count": 579.0,
+  "mean": 0.7684,
+  "lo": 0.6483,
+  "hi": 0.9047,
+  "median": 0.25,
+  "with_ai": 1.7938
+ }
+]

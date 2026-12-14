@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+data/raw/
+public/data/
+results/quick/
+results/full_run.log
+cache/judge_run.log
+__pycache__/
+*.pyc
+.DS_Store

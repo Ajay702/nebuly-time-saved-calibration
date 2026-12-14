@@ -1,0 +1,27 @@
+{
+ "model": "sonnet",
+ "answer": {
+  "estimates": [
+   {
+    "id": "pylint-dev__pylint-4970",
+    "minutes": 10
+   },
+   {
+    "id": "pytest-dev__pytest-7521",
+    "minutes": 15
+   },
+   {
+    "id": "astropy__astropy-13398",
+    "minutes": 240
+   },
+   {
+    "id": "astropy__astropy-13579",
+    "minutes": 45
+   },
+   {
+    "id": "scikit-learn__scikit-learn-25232",
+    "minutes": 20
+   }
+  ]
+ }
+}
